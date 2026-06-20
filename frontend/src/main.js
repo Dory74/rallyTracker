@@ -7,6 +7,7 @@ const mapView = createMapView(locations);
 
 const playPauseButton = document.getElementById('play-pause');
 const slider = document.getElementById('progress-slider');
+const followCarToggle = document.getElementById('follow-car-toggle');
 const stopAtMarkerToggle = document.getElementById('stop-at-marker-toggle');
 const speedInput = document.getElementById('speed-multiplier');
 const currentTimeLabel = document.getElementById('current-time');
@@ -54,6 +55,7 @@ function createPlaybackInstance(initialPercent = 0) {
     getPlaybackMode,
     onPlayingChange: updatePlayingState,
     onFrame: (frame) => {
+      mapView.setFollowProgress(followCarToggle.checked);
       mapView.renderFrame(frame);
       updatePlaybackUi(frame);
     },

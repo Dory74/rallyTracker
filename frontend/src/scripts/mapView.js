@@ -6,9 +6,13 @@ import * as turf from '@turf/turf';
 
 import carIconUrl from '../assets/carIcon.png';
 
+const FOLLOW_TOLERANCE_RATIO = 0.18;
+const FOLLOW_STEP_PX = 10;
+
 export function createMapView(locations) {
   const map = L.map('map').setView([locations[0].locationLat, locations[0].locationLng], 8);
   const markers = [];
+  let shouldFollowProgress = true;
 
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
     maxZoom: 19,
@@ -86,7 +90,38 @@ export function createMapView(locations) {
     const safeDistanceKm = Math.max(0, Math.min(distanceKm, routeLengthKm));
     const point = turf.along(routeLine, safeDistanceKm, { units: 'kilometers' });
     const [lng, lat] = point.geometry.coordinates;
-    progressMarker.setLatLng([lat, lng]);
+    const markerLatLng = L.latLng(lat, lng);
+
+    progressMarker.setLatLng(markerLatLng);
+
+    if (!shouldFollowProgress) {
+      return;
+    }
+
+    const mapCenter = map.getCenter();
+    const mapSize = map.getSize();
+    const markerPoint = map.latLngToContainerPoint(markerLatLng);
+    const centerPoint = map.latLngToContainerPoint(mapCenter);
+    const toleranceX = mapSize.x * FOLLOW_TOLERANCE_RATIO;
+    const toleranceY = mapSize.y * FOLLOW_TOLERANCE_RATIO;
+    const deltaX = markerPoint.x - centerPoint.x;
+    const deltaY = markerPoint.y - centerPoint.y;
+    const offsetX = Math.abs(deltaX);
+    const offsetY = Math.abs(deltaY);
+
+    if (offsetX > toleranceX || offsetY > toleranceY) {
+      const stepX = offsetX > toleranceX
+        ? Math.sign(deltaX) * Math.min(FOLLOW_STEP_PX, offsetX - toleranceX)
+        : 0;
+      const stepY = offsetY > toleranceY
+        ? Math.sign(deltaY) * Math.min(FOLLOW_STEP_PX, offsetY - toleranceY)
+        : 0;
+
+      map.panBy([stepX, stepY], {
+        animate: true,
+        duration: 0.2,
+      });
+    }
   }
 
   control.on('routesfound', (event) => {
@@ -114,6 +149,9 @@ export function createMapView(locations) {
   return {
     onRouteReady(callback) {
       routeReadyCallback = callback;
+    },
+    setFollowProgress(nextValue) {
+      shouldFollowProgress = nextValue;
     },
     renderFrame(frame) {
       moveProgressMarker(frame.distanceKm);

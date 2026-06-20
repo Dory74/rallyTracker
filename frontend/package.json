@@ -12,8 +12,10 @@
     "vite": "^8.0.12"
   },
   "dependencies": {
+    "@tailwindcss/vite": "^4.3.1",
     "@turf/turf": "^7.3.5",
     "leaflet": "^1.9.4",
-    "leaflet-routing-machine": "^3.2.12"
+    "leaflet-routing-machine": "^3.2.12",
+    "tailwindcss": "^4.3.1"
   }
 }
