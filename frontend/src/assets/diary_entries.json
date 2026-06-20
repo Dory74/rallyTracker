@@ -1,0 +1,47 @@
+[{
+    "id": 1,
+    "locationAddress": "101 Neville Rd, London, UK",
+    "locationLat": 51.90755879104934, 
+    "locationLng": -0.44337945298912335,
+    "locationDate": "2024-06-18",
+    "locationTime": "17:00",
+    "locationNotes": ["Where the mighty Fabia was aquired"],
+    "locationImage": ["fabia.jpg"],
+    "entryOwner": "Blake Smith"
+},
+{
+    "id": 2,
+    "locationAddress": "270 Marsh Rd, Leagrave, Luton LU3 2TU",
+    "locationLat": 51.907406904016376, 
+    "locationLng": -0.45711922163256313, 
+    "locationDate": "2024-06-18",
+    "locationTime": "17:00",
+    "locationNotes": ["Where the boys waited for a few hours try to figure insurance"],
+    "locationImage": ["fabia.jpg"],
+    "entryOwner": "Blake Smith"
+    
+},
+{
+    "id": 3,
+    "locationAddress": "6 Pike Cl, Aldershot GU11 2QS",
+    "locationLat": 51.25086542874547, 
+    "locationLng": -0.7502347219842235, 
+    "locationDate": "2024-06-18",
+    "locationTime": "19:00",
+    "locationNotes": ["Where the boys meet Jhonny Fisdher, shout out to the lad for helping us out with the roof basket "],
+    "locationImage": ["fabia.jpg"],
+    "entryOwner": "Blake Smith"
+    
+},
+{
+    "id": 4,
+    "locationAddress": "10 Montague Rd, London, UK",
+    "locationLat": 50.996717014011836,
+    "locationLng": -0.7296859101249188,
+    "locationDate": "2024-06-18",
+    "locationTime": "20:30",
+    "locationNotes": ["Back to the house where she lay for the next few days until we could get isnurance and drive her"],
+    "locationImage": ["fabia.jpg"],
+    "entryOwner": "Blake Smith"
+}
+]

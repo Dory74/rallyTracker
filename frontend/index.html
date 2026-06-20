@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <!-- <link rel="icon" type="image/svg+xml" href="/favicon.svg" /> -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="src/style.css">
+  <script type="module" src="/src/main.js"></script>
+
+  <title>Rally Viewer</title>
+</head>
+
+<body>
+  <main class="layout">
+    <h1>Mongol Rally Viewer</h1>
+    <div id="map"></div>
+    <div class="controls">
+      <button id="play-pause" type="button">Play</button>
+      <input id="progress-slider" type="range" min="0" max="100" value="0">
+      <label class="toggle">
+        <input id="stop-at-marker-toggle" type="checkbox">
+        Stop at markers
+      </label>
+      <label for="speed-multiplier">Speed</label>
+      <input id="speed-multiplier" type="number" min="0.1" step="0.1" value="600">
+      <span id="current-time"></span>
+      <span id="current-location"></span>
+    </div>
+  </main>
+</body>
+
+</html>
