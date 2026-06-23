@@ -221,7 +221,6 @@ function renderDonationProgress(donationData, statusMessage) {
   const percentElement = getDonationElement('donation-percent');
   const supportersElement = getDonationElement('donation-supporters');
   const statusElement = getDonationElement('donation-status');
-  const tabAmountElement = getDonationElement('donation-tab-amount');
 
   if (!amountElement || !targetElement || !meterElement || !fillElement) {
     return;
@@ -235,10 +234,6 @@ function renderDonationProgress(donationData, statusMessage) {
   targetElement.textContent = `raised of ${formatCurrency(donationData.targetAmount)} minimum target`;
   meterElement.setAttribute('aria-label', `Donation progress: ${roundedPercent} percent`);
   fillElement.style.width = `${displayPercent}%`;
-
-  if (tabAmountElement) {
-    tabAmountElement.textContent = `${formatCurrency(donationData.totalRaised)} raised`;
-  }
 
   if (percentElement) {
     percentElement.textContent = `${roundedPercent}%`;

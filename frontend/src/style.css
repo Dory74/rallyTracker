@@ -3,11 +3,11 @@ body {
   margin: 0;
   font-family: Verdana, Arial, sans-serif;
   background:
-    linear-gradient(45deg, rgba(255, 255, 255, 0.32) 25%, transparent 25%),
-    linear-gradient(-45deg, rgba(255, 255, 255, 0.32) 25%, transparent 25%),
-    linear-gradient(45deg, transparent 75%, rgba(255, 255, 255, 0.32) 75%),
-    linear-gradient(-45deg, transparent 75%, rgba(255, 255, 255, 0.32) 75%),
-    #17a6c8;
+    linear-gradient(45deg, rgba(255, 247, 184, 0.36) 25%, transparent 25%),
+    linear-gradient(-45deg, rgba(255, 247, 184, 0.36) 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, rgba(255, 247, 184, 0.36) 75%),
+    linear-gradient(-45deg, transparent 75%, rgba(255, 247, 184, 0.36) 75%),
+    #41c7a5;
   background-position: 0 0, 0 8px, 8px -8px, -8px 0;
   background-size: 16px 16px;
   color: #12003d;
@@ -76,7 +76,7 @@ p {
 
 .site-header {
   margin-bottom: 18px;
-  background: #fff7b8;
+  background: #ffe9a6;
 }
 
 .donation-popout {
@@ -116,17 +116,6 @@ p {
   writing-mode: vertical-rl;
 }
 
-.donation-popout__tab-amount {
-  padding: 5px 7px;
-  background: #12003d;
-  color: #00ff66;
-  font-size: 12px;
-  line-height: 1.1;
-  text-orientation: initial;
-  white-space: nowrap;
-  writing-mode: horizontal-tb;
-}
-
 .donation-popout__panel {
   background: #d7d7d7;
   border: 3px solid #12003d;
@@ -139,7 +128,7 @@ p {
 
 .donation-popout__body {
   padding: 14px;
-  background: #fff7b8;
+  background: #ffe9a6;
   border-top: 2px solid #ffffff;
   border-left: 2px solid #ffffff;
   border-right: 2px solid #6b6b6b;
@@ -228,7 +217,7 @@ p {
   gap: 18px;
   padding: 22px;
   background:
-    linear-gradient(90deg, rgba(255, 255, 255, 0.75), rgba(255, 255, 255, 0.28)),
+    linear-gradient(90deg, rgba(255, 247, 215, 0.82), rgba(255, 255, 255, 0.28)),
     url('assets/banner.jpg');
   background-position: center;
   background-size: cover;
@@ -260,7 +249,7 @@ p {
   align-content: start;
   gap: 8px;
   padding: 10px;
-  background: #ffffff;
+  background: #fff7d7;
   border: 2px dashed #12003d;
 }
 
@@ -268,22 +257,41 @@ p {
   display: block;
   min-height: 44px;
   padding: 8px 10px;
-  background: #ffea00;
+  background: #ffd43b;
   border: 2px outset #ffffff;
   color: #12003d;
   text-align: center;
   align-content: center;
+  text-decoration: none;
+  transition: background-color 140ms ease, box-shadow 140ms ease, transform 140ms ease;
+}
+
+.quick-links a:hover {
+  background: #ff4aa2;
+  color: #12003d;
+  box-shadow: 4px 4px 0 #12003d;
+  transform: translate(-2px, -2px);
+}
+
+.quick-links a:active {
+  border-style: inset;
+  box-shadow: 1px 1px 0 #12003d;
+  transform: translate(1px, 1px);
 }
 
 .quick-links__primary {
-  background: #00ff66 !important;
+  background: #00e676 !important;
   box-shadow: 3px 3px 0 #ff4aa2;
+}
+
+.quick-links__primary:hover {
+  background: #ffea00 !important;
 }
 
 .start-here {
   margin-bottom: 18px;
   padding: 16px;
-  background: #ffffff;
+  background: #fff7d7;
 }
 
 .start-here__grid {
@@ -298,7 +306,7 @@ p {
   padding: 14px;
   align-content: start;
   gap: 8px;
-  background: #fff7b8;
+  background: #ffe6f2;
   border: 3px outset #ffffff;
   color: #12003d;
   text-decoration: none;
@@ -309,12 +317,12 @@ p {
 }
 
 .start-card:hover {
-  background: #eaffff;
+  background: #dff7ff;
   color: #12003d;
 }
 
 .start-card--donate {
-  background: #d8ffe2;
+  background: #daf7c2;
 }
 
 .start-card__label {
@@ -334,7 +342,7 @@ p {
   max-width: 65ch;
   margin: 0;
   padding: 12px 14px;
-  background: #fff7b8;
+  background: #ffe9a6;
   border-top: 3px solid #12003d;
   font-weight: 700;
 }
@@ -668,11 +676,11 @@ p {
 }
 
 .charity-card {
-  background: #d8ffe2;
+  background: #daf7c2;
 }
 
 .adventurists-card {
-  background: #fff3cf;
+  background: #fff0bd;
 }
 
 .donate-card {
@@ -704,7 +712,7 @@ p {
 
 .social-card {
   display: block;
-  background: #e7f0ff;
+  background: #dff7ff;
 }
 
 .fake-browser {
@@ -747,7 +755,7 @@ p {
 .gallery-grid figure {
   margin: 0;
   padding: 8px;
-  background: #fff7b8;
+  background: #ffe9a6;
   border: 2px solid #12003d;
 }
 
@@ -789,7 +797,7 @@ p {
   display: grid;
   grid-template-columns: 260px repeat(2, minmax(0, 1fr));
   gap: 14px;
-  background: #eaffff;
+  background: #dff7ff;
 }
 
 .team-message__intro,
@@ -820,7 +828,7 @@ p {
 
 .team-note--wide {
   grid-column: 2 / -1;
-  background: #fff7b8;
+  background: #ffe9a6;
 }
 
 .site-footer {
