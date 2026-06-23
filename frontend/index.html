@@ -8,29 +8,289 @@
   <link rel="stylesheet" href="src/style.css">
   <script type="module" src="/src/main.js"></script>
 
-  <title>Rally Viewer</title>
+  <title>Not So Fabia Rally HQ</title>
 </head>
 
 <body>
-  <main class="layout">
-    <h1>Mongol Rally Viewer</h1>
-    <div id="map"></div>
-    <div class="controls">
-      <button id="play-pause" type="button">Play</button>
-      <input id="progress-slider" type="range" min="0" max="100" value="0">
-      <label class="toggle">
-        <input id="follow-car-toggle" type="checkbox" checked>
-        Follow car
-      </label>
-      <label class="toggle">
-        <input id="stop-at-marker-toggle" type="checkbox">
-        Stop at markers
-      </label>
-      <label for="speed-multiplier">Speed</label>
-      <input id="speed-multiplier" type="number" min="0.1" step="0.1" value="600">
-      <span id="current-time"></span>
-      <span id="current-location"></span>
-    </div>
+  <main id="top" class="layout">
+    <header class="site-header">
+      <div class="top-strip">
+        <span>WELCOME TO THE OFFICIAL NOT SO FABIA RALLY TRACKER</span>
+        <span>BEST VIEWED WITH SNACKS, MAPS AND QUESTIONABLE CONFIDENCE</span>
+      </div>
+
+      <div class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Mongol Rally 2026</p>
+          <h1>Not So Fabia Rally HQ</h1>
+          <p>
+            A very small car, a very long route, and a gloriously old-school internet
+            control room for following the chaos.
+          </p>
+        </div>
+
+        <nav class="quick-links" aria-label="Featured links">
+          <a href="#tracker">Tracker</a>
+          <a class="quick-links__primary" href="#donate">
+            Donate
+          </a>
+          <a href="https://www.instagram.com/notsofabia/" target="_blank" rel="noreferrer">
+            Instagram
+          </a>
+          <a href="#gallery">Gallery</a>
+          <a href="#team">Team</a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="start-here" aria-labelledby="start-here-heading">
+      <div class="section-heading">
+        <p class="eyebrow">Start here</p>
+        <h2 id="start-here-heading">Three things before the wheels fall off</h2>
+      </div>
+
+      <div class="start-here__grid">
+        <a class="start-card" href="#team">
+          <span class="start-card__label">Who we are</span>
+          <strong>Tiny Skoda, long route, questionable decisions.</strong>
+        </a>
+        <a class="start-card start-card--donate" href="#donate">
+          <span class="start-card__label">Why donate</span>
+          <strong>Cool Earth gets the useful bit of this nonsense.</strong>
+        </a>
+        <a class="start-card" href="#tracker">
+          <span class="start-card__label">Track the car</span>
+          <strong>Returning visitor? Jump straight to Route-O-Matic.</strong>
+        </a>
+      </div>
+    </section>
+
+    <aside id="donate" class="donation-popout" aria-labelledby="donation-popout-heading" tabindex="-1">
+      <div class="donation-popout__tab" aria-hidden="true">
+        <span class="donation-popout__tab-label">DONATION STATUS</span>
+        <span id="donation-tab-amount" class="donation-popout__tab-amount">£239 raised</span>
+      </div>
+      <div class="donation-popout__panel">
+        <div class="window-title donation-popout__title">
+          <span id="donation-popout-heading">COOL EARTH FUND-O-METER</span>
+          <span class="window-buttons" aria-hidden="true">_ □ X</span>
+        </div>
+
+        <div class="donation-popout__body">
+          <p class="card-kicker">JustGiving preview</p>
+          <div id="donation-amount" class="donation-popout__amount">£0</div>
+          <p id="donation-target" class="donation-popout__target">raised of £500 minimum target</p>
+
+          <div id="donation-meter" class="donation-meter" aria-label="Donation progress: 0 percent">
+            <div id="donation-meter-fill" class="donation-meter__fill" style="width: 0%;"></div>
+          </div>
+
+          <div class="donation-popout__stats">
+            <span id="donation-percent">0%</span>
+            <span id="donation-supporters">0 supporters</span>
+          </div>
+
+          <p id="donation-status" class="donation-popout__status">Checking JustGiving...</p>
+
+          <a class="big-button" href="https://www.justgiving.com/page/notsofabia2026?utm_medium=FR&utm_source=CL"
+            target="_blank" rel="noreferrer">
+            Donate to Cool Earth on JustGiving
+          </a>
+        </div>
+      </div>
+    </aside>
+
+    <section id="team" class="team-message" aria-labelledby="team-heading">
+      <div class="team-message__intro">
+        <p class="eyebrow">Message from the team</p>
+        <h2 id="team-heading">Who are these idiots?</h2>
+        <p>
+          We are taking a tiny Skoda Fabia on the Mongol Rally because it sounds funny,
+          difficult, and just about possible.
+        </p>
+      </div>
+
+      <article class="team-note">
+        <h3>The short version</h3>
+        <p>
+          The real point is raising money for Cool Earth, so if you enjoy bad decisions
+          for a good cause, please donate. The Adventurists also require us to raise
+          £500 minimum, so please send help.
+        </p>
+      </article>
+
+      <article class="team-note">
+        <h3>Why Cool Earth</h3>
+        <p>
+          Cool Earth supports Indigenous peoples and local communities protecting
+          rainforest. Donations help communities keep rainforest standing using local
+          knowledge, practical funding, and long-term support.
+        </p>
+        <a href="https://www.coolearth.org/" target="_blank" rel="noreferrer">Read about Cool Earth</a>
+      </article>
+
+      <article class="team-note team-note--wide">
+        <h3>Sponsor a stupid idea</h3>
+        <p>
+          Donate a bigger amount and send us a challenge: a weird detour, your name on
+          the car, or some other terrible idea we will probably regret. Message
+          <a href="https://www.instagram.com/notsofabia/" target="_blank" rel="noreferrer">(@notsofabia)</a>
+          or
+          <a href="https://www.instagram.com/a.paterson_/" target="_blank" rel="noreferrer">a.paterson_</a>.
+        </p>
+        <p>Thanks, love you all,<br>Adam, Ari, Blake, Zac.</p>
+      </article>
+    </section>
+
+    <section id="tracker" class="tracker-shell" aria-labelledby="tracker-heading">
+      <div class="window-title">
+        <span id="tracker-heading">Live Tracker: Route-O-Matic 2000</span>
+        <span class="window-buttons" aria-hidden="true">_ □ X</span>
+      </div>
+
+      <p class="tracker-intro">
+        Returning visitor? This is the bit you came for. Follow our route here once
+        the rally starts. Hit play to replay the journey from our diary entries.
+      </p>
+
+      <div class="map-frame">
+        <div id="map"></div>
+      </div>
+
+      <div class="controls">
+        <button id="play-pause" type="button">Play</button>
+        <input id="progress-slider" type="range" min="0" max="100" value="0">
+        <label class="toggle">
+          <input id="follow-car-toggle" type="checkbox" checked>
+          Follow car
+        </label>
+        <label class="toggle">
+          <input id="stop-at-marker-toggle" type="checkbox">
+          Stop at markers
+        </label>
+        <label for="speed-multiplier">Speed</label>
+        <input id="speed-multiplier" type="number" min="0.1" step="0.1" value="600">
+        <span id="current-time"></span>
+        <span id="current-location"></span>
+      </div>
+    </section>
+
+    <section class="content-grid" aria-label="Rally information">
+      <article class="preview-card adventurists-card">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80"
+          alt="Open road through hills">
+        <div class="card-body">
+          <p class="card-kicker">The Adventurists</p>
+          <h2>What is the Mongol Rally?</h2>
+          <p>
+            The Adventurists describe it as a route with a start, a finish, and a huge
+            amount of unknown in between. For 2026, the rally launches near Prague and
+            finishes in far east Kazakhstan.
+          </p>
+          <ul>
+            <li>Launch day: 12 July 2026</li>
+            <li>Finish parties: 15 and 22 August 2026</li>
+            <li>Small car, no support crew, maximum story potential</li>
+          </ul>
+          <a class="card-link" href="https://www.theadventurists.com/guides/mongol-rally/" target="_blank"
+            rel="noreferrer">
+            Read the rally guide
+          </a>
+        </div>
+      </article>
+
+      <article class="preview-card charity-card">
+        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=80"
+          alt="Sunlight in a green forest">
+        <div class="card-body">
+          <p class="card-kicker">Cool Earth</p>
+          <h2>Why we are fundraising</h2>
+          <p>
+            Cool Earth backs Indigenous peoples and local communities protecting rainforest.
+            Their work focuses on people, rainforest, and climate action.
+          </p>
+          <ul>
+            <li>Supports rainforest communities with practical funding</li>
+            <li>Works to keep tropical rainforest standing</li>
+            <li>Official charity connected with the Mongol Rally</li>
+          </ul>
+          <a class="card-link" href="https://www.coolearth.org/" target="_blank" rel="noreferrer">
+            Visit Cool Earth
+          </a>
+        </div>
+      </article>
+
+      <article class="preview-card donate-card">
+        <div class="pixel-badge">DONATE.EXE</div>
+        <div class="card-body">
+          <p class="card-kicker">JustGiving</p>
+          <h2>Donate to Cool Earth</h2>
+          <p>
+            Every donation through our JustGiving page supports the charity mission behind
+            the rally. This panel is styled like an old web advert, but the cause is real.
+          </p>
+          <a class="big-button" href="https://www.justgiving.com/page/notsofabia2026?utm_medium=FR&utm_source=CL"
+            target="_blank" rel="noreferrer">
+            Donate to Cool Earth on JustGiving
+          </a>
+        </div>
+      </article>
+
+      <article class="preview-card social-card">
+        <div class="fake-browser">
+          <div class="browser-bar">instagram.com/notsofabia</div>
+          <img src="https://images.unsplash.com/photo-1527631746610-bca00a040d60?auto=format&fit=crop&w=900&q=80"
+            alt="Friends travelling with bags">
+        </div>
+        <div class="card-body">
+          <p class="card-kicker">Social feed</p>
+          <h2>Follow Not So Fabia</h2>
+          <p>
+            Road updates, workshop panic, team moments, and whatever survives the upload
+            signal will live on our Instagram.
+          </p>
+          <a class="card-link" href="https://www.instagram.com/notsofabia/" target="_blank" rel="noreferrer">
+            Preview the Instagram page
+          </a>
+        </div>
+      </article>
+    </section>
+
+    <section id="gallery" class="gallery-section" aria-labelledby="gallery-heading">
+      <div class="section-heading">
+        <p class="eyebrow">Photo album</p>
+        <h2 id="gallery-heading">Photo Dump Loading...</h2>
+      </div>
+
+      <div class="gallery-grid">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=700&q=80"
+            alt="Desert road landscape">
+          <figcaption>Placeholder: launch day chaos</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=700&q=80"
+            alt="Car on an open mountain road">
+          <figcaption>Placeholder: car prep</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=700&q=80"
+            alt="Wide open road">
+          <figcaption>Placeholder: border day</figcaption>
+        </figure>
+        <figure class="upload-placeholder">
+          <span>+</span>
+          <figcaption>Add team photos here</figcaption>
+        </figure>
+      </div>
+    </section>
+
+
+
+    <footer class="site-footer">
+      <span>© 2026 Not So Fabia</span>
+      <a href="#top">Back to top</a>
+    </footer>
   </main>
 </body>
 

@@ -4,11 +4,48 @@ export const PLAYBACK_MODES = {
   stopAtMarkers: 'stop-at-markers',
 };
 
+/*
+ * This file owns playback timing.
+ * It turns real entry timestamps into route segments that can be animated.
+ * It supports two playback modes: pausing briefly at every marker, or stopping at markers.
+ * It reports frame objects to main.js so the map and controls can update.
+ */
+
+/**
+ * Builds one frame object for a location marker.
+ *
+ * Parameters:
+ * - distanceKm: the route distance for this marker.
+ * - entryIndex: the index of the active location.
+ * - timestampMs: the time to show in the controls.
+ * - locations: the sorted location entries.
+ * Returns: a playback frame object.
+ */
+function createMarkerFrame(distanceKm, entryIndex, timestampMs, locations) {
+  return {
+    distanceKm,
+    activeEntryIndex: entryIndex,
+    currentTimestampMs: timestampMs,
+    currentLocation: locations[entryIndex],
+  };
+}
+
+/**
+ * Builds playback segments that include a short pause at each marker.
+ *
+ * Parameters:
+ * - locations: sorted location entries.
+ * - entryDistancesKm: route distances for each location.
+ * - markerDwellMs: how long to pause at each marker.
+ * Returns: an object containing segments and totalDurationMs.
+ */
 function buildDwellSegments(locations, entryDistancesKm, markerDwellMs) {
   const segments = [];
   let elapsedMs = 0;
 
-  locations.forEach((location, index) => {
+  for (let index = 0; index < locations.length; index += 1) {
+    const location = locations[index];
+
     segments.push({
       type: 'stop',
       startElapsedMs: elapsedMs,
@@ -19,26 +56,25 @@ function buildDwellSegments(locations, entryDistancesKm, markerDwellMs) {
     });
     elapsedMs += markerDwellMs;
 
-    if (index === locations.length - 1) {
-      return;
+    if (index < locations.length - 1) {
+      const nextLocation = locations[index + 1];
+      const realTimeGapMs = nextLocation.timestampMs - location.timestampMs;
+      const travelDurationMs = Math.max(realTimeGapMs, 1);
+
+      segments.push({
+        type: 'travel',
+        startElapsedMs: elapsedMs,
+        endElapsedMs: elapsedMs + travelDurationMs,
+        fromIndex: index,
+        toIndex: index + 1,
+        fromDistanceKm: entryDistancesKm[index],
+        toDistanceKm: entryDistancesKm[index + 1],
+        startTimestampMs: location.timestampMs,
+        endTimestampMs: nextLocation.timestampMs,
+      });
+      elapsedMs += travelDurationMs;
     }
-
-    const nextLocation = locations[index + 1];
-    const travelDurationMs = Math.max(nextLocation.timestampMs - location.timestampMs, 1);
-
-    segments.push({
-      type: 'travel',
-      startElapsedMs: elapsedMs,
-      endElapsedMs: elapsedMs + travelDurationMs,
-      fromIndex: index,
-      toIndex: index + 1,
-      fromDistanceKm: entryDistancesKm[index],
-      toDistanceKm: entryDistancesKm[index + 1],
-      startTimestampMs: location.timestampMs,
-      endTimestampMs: nextLocation.timestampMs,
-    });
-    elapsedMs += travelDurationMs;
-  });
+  }
 
   return {
     segments,
@@ -46,6 +82,14 @@ function buildDwellSegments(locations, entryDistancesKm, markerDwellMs) {
   };
 }
 
+/**
+ * Builds playback segments that only cover movement between markers.
+ *
+ * Parameters:
+ * - locations: sorted location entries.
+ * - entryDistancesKm: route distances for each location.
+ * Returns: an object containing segments and totalDurationMs.
+ */
 function buildTravelSegments(locations, entryDistancesKm) {
   const segments = [];
   let elapsedMs = 0;
@@ -53,7 +97,8 @@ function buildTravelSegments(locations, entryDistancesKm) {
   for (let index = 0; index < locations.length - 1; index += 1) {
     const currentLocation = locations[index];
     const nextLocation = locations[index + 1];
-    const travelDurationMs = Math.max(nextLocation.timestampMs - currentLocation.timestampMs, 1);
+    const realTimeGapMs = nextLocation.timestampMs - currentLocation.timestampMs;
+    const travelDurationMs = Math.max(realTimeGapMs, 1);
 
     segments.push({
       type: 'travel',
@@ -75,21 +120,47 @@ function buildTravelSegments(locations, entryDistancesKm) {
   };
 }
 
+/**
+ * Finds the segment that contains the current playback time.
+ *
+ * Parameters:
+ * - segments: the playback segments.
+ * - elapsedMs: the current playback time.
+ * Returns: the matching segment, or the final segment as a fallback.
+ */
 function findSegment(segments, elapsedMs) {
-  return segments.find(
-    (segment) => elapsedMs >= segment.startElapsedMs && elapsedMs <= segment.endElapsedMs
-  ) || segments[segments.length - 1];
+  for (let i = 0; i < segments.length; i += 1) {
+    const segment = segments[i];
+
+    if (elapsedMs >= segment.startElapsedMs && elapsedMs <= segment.endElapsedMs) {
+      return segment;
+    }
+  }
+
+  return segments[segments.length - 1];
 }
 
+/**
+ * Creates a frame for a stop segment.
+ *
+ * Parameters:
+ * - segment: a stop segment from buildDwellSegments().
+ * - locations: sorted location entries.
+ * Returns: a playback frame object.
+ */
 function getStopFrame(segment, locations) {
-  return {
-    distanceKm: segment.distanceKm,
-    activeEntryIndex: segment.entryIndex,
-    currentTimestampMs: segment.timestampMs,
-    currentLocation: locations[segment.entryIndex],
-  };
+  return createMarkerFrame(segment.distanceKm, segment.entryIndex, segment.timestampMs, locations);
 }
 
+/**
+ * Creates a frame for travel between two entries.
+ *
+ * Parameters:
+ * - segment: a travel segment.
+ * - locations: sorted location entries.
+ * - elapsedMs: the current playback time.
+ * Returns: a playback frame object.
+ */
 function getTravelFrame(segment, locations, elapsedMs) {
   const segmentElapsedMs = elapsedMs - segment.startElapsedMs;
   const segmentDurationMs = Math.max(segment.endElapsedMs - segment.startElapsedMs, 1);
@@ -104,45 +175,72 @@ function getTravelFrame(segment, locations, elapsedMs) {
   };
 }
 
+/**
+ * Finds the active travel segment for stop-at-markers mode.
+ *
+ * Parameters:
+ * - segments: travel-only playback segments.
+ * - elapsedMs: the previous playback time.
+ * Returns: the active travel segment, or null if none is active.
+ */
+function findActiveTravelSegment(segments, elapsedMs) {
+  for (let i = 0; i < segments.length; i += 1) {
+    const segment = segments[i];
+
+    if (elapsedMs >= segment.startElapsedMs && elapsedMs < segment.endElapsedMs) {
+      return segment;
+    }
+  }
+
+  return null;
+}
+
+/**
+ * Creates the correct frame for stop-at-markers mode.
+ *
+ * Parameters:
+ * - segments: travel-only playback segments.
+ * - locations: sorted location entries.
+ * - elapsedMs: the current playback time.
+ * - totalDurationMs: the full playback duration.
+ * Returns: a playback frame object.
+ */
 function getStopAtMarkersFrame(segments, locations, elapsedMs, totalDurationMs) {
   if (elapsedMs <= 0) {
-    return {
-      distanceKm: segments[0].fromDistanceKm,
-      activeEntryIndex: 0,
-      currentTimestampMs: locations[0].timestampMs,
-      currentLocation: locations[0],
-    };
+    return createMarkerFrame(segments[0].fromDistanceKm, 0, locations[0].timestampMs, locations);
   }
 
   if (elapsedMs >= totalDurationMs) {
     const lastIndex = locations.length - 1;
     const lastSegment = segments[segments.length - 1];
 
-    return {
-      distanceKm: lastSegment.toDistanceKm,
-      activeEntryIndex: lastIndex,
-      currentTimestampMs: locations[lastIndex].timestampMs,
-      currentLocation: locations[lastIndex],
-    };
+    return createMarkerFrame(
+      lastSegment.toDistanceKm,
+      lastIndex,
+      locations[lastIndex].timestampMs,
+      locations
+    );
   }
 
-  for (const segment of segments) {
+  for (let i = 0; i < segments.length; i += 1) {
+    const segment = segments[i];
+
     if (elapsedMs === segment.startElapsedMs) {
-      return {
-        distanceKm: segment.fromDistanceKm,
-        activeEntryIndex: segment.fromIndex,
-        currentTimestampMs: segment.startTimestampMs,
-        currentLocation: locations[segment.fromIndex],
-      };
+      return createMarkerFrame(
+        segment.fromDistanceKm,
+        segment.fromIndex,
+        segment.startTimestampMs,
+        locations
+      );
     }
 
     if (elapsedMs === segment.endElapsedMs) {
-      return {
-        distanceKm: segment.toDistanceKm,
-        activeEntryIndex: segment.toIndex,
-        currentTimestampMs: segment.endTimestampMs,
-        currentLocation: locations[segment.toIndex],
-      };
+      return createMarkerFrame(
+        segment.toDistanceKm,
+        segment.toIndex,
+        segment.endTimestampMs,
+        locations
+      );
     }
 
     if (elapsedMs > segment.startElapsedMs && elapsedMs < segment.endElapsedMs) {
@@ -153,48 +251,69 @@ function getStopAtMarkersFrame(segments, locations, elapsedMs, totalDurationMs) 
   const fallbackIndex = locations.length - 1;
   const fallbackSegment = segments[segments.length - 1];
 
-  return {
-    distanceKm: fallbackSegment.toDistanceKm,
-    activeEntryIndex: fallbackIndex,
-    currentTimestampMs: locations[fallbackIndex].timestampMs,
-    currentLocation: locations[fallbackIndex],
-  };
+  return createMarkerFrame(
+    fallbackSegment.toDistanceKm,
+    fallbackIndex,
+    locations[fallbackIndex].timestampMs,
+    locations
+  );
 }
 
-export function createPlayback({
-  locations,
-  entryDistancesKm,
-  markerDwellMs = MARKER_DWELL_MS,
-  onFrame,
-  onPlayingChange,
-  getSpeedMultiplier,
-  getPlaybackMode,
-}) {
+/**
+ * Creates the playback controller used by main.js.
+ *
+ * Parameters:
+ * - config: locations, distances, callbacks, speed getter, and mode getter.
+ * Returns: an object with methods to render, play/pause, seek, and read progress.
+ */
+export function createPlayback(config) {
+  const locations = config.locations;
+  const entryDistancesKm = config.entryDistancesKm;
+  const markerDwellMs = config.markerDwellMs || MARKER_DWELL_MS;
+  const onFrame = config.onFrame;
+  const onPlayingChange = config.onPlayingChange;
+  const getSpeedMultiplier = config.getSpeedMultiplier;
+  const getPlaybackMode = config.getPlaybackMode;
   const playbackMode = getPlaybackMode();
   const effectiveMarkerDwellMs = markerDwellMs * Math.max(getSpeedMultiplier(), 0.1);
-  const { segments, totalDurationMs } =
-    playbackMode === PLAYBACK_MODES.stopAtMarkers
-      ? buildTravelSegments(locations, entryDistancesKm)
-      : buildDwellSegments(locations, entryDistancesKm, effectiveMarkerDwellMs);
+  let segmentData = null;
 
+  if (playbackMode === PLAYBACK_MODES.stopAtMarkers) {
+    segmentData = buildTravelSegments(locations, entryDistancesKm);
+  } else {
+    segmentData = buildDwellSegments(locations, entryDistancesKm, effectiveMarkerDwellMs);
+  }
+
+  const segments = segmentData.segments;
+  const totalDurationMs = segmentData.totalDurationMs;
   let elapsedPlaybackMs = 0;
   let animationFrameId = null;
   let lastFrameTime = 0;
   let isPlaying = false;
 
+  /**
+   * Builds the current frame and sends it to the app.
+   *
+   * Parameters: none.
+   * Returns: nothing.
+   */
   function emitFrame() {
     const clampedElapsedMs = Math.max(0, Math.min(elapsedPlaybackMs, totalDurationMs));
+    let frame = null;
+
     elapsedPlaybackMs = clampedElapsedMs;
 
-    const frame =
-      playbackMode === PLAYBACK_MODES.stopAtMarkers
-        ? getStopAtMarkersFrame(segments, locations, clampedElapsedMs, totalDurationMs)
-        : (() => {
-            const segment = findSegment(segments, clampedElapsedMs);
-            return segment.type === 'stop'
-              ? getStopFrame(segment, locations)
-              : getTravelFrame(segment, locations, clampedElapsedMs);
-          })();
+    if (playbackMode === PLAYBACK_MODES.stopAtMarkers) {
+      frame = getStopAtMarkersFrame(segments, locations, clampedElapsedMs, totalDurationMs);
+    } else {
+      const segment = findSegment(segments, clampedElapsedMs);
+
+      if (segment.type === 'stop') {
+        frame = getStopFrame(segment, locations);
+      } else {
+        frame = getTravelFrame(segment, locations, clampedElapsedMs);
+      }
+    }
 
     onFrame({
       ...frame,
@@ -203,6 +322,12 @@ export function createPlayback({
     });
   }
 
+  /**
+   * Stops playback and cancels the next animation frame.
+   *
+   * Parameters: none.
+   * Returns: nothing.
+   */
   function stop() {
     isPlaying = false;
     lastFrameTime = 0;
@@ -215,6 +340,13 @@ export function createPlayback({
     onPlayingChange(false);
   }
 
+  /**
+   * Advances playback on each browser animation frame.
+   *
+   * Parameters:
+   * - frameTime: the browser-provided timestamp for the animation frame.
+   * Returns: nothing.
+   */
   function tick(frameTime) {
     if (!isPlaying) {
       return;
@@ -231,11 +363,7 @@ export function createPlayback({
     lastFrameTime = frameTime;
 
     if (playbackMode === PLAYBACK_MODES.stopAtMarkers) {
-      const activeTravelSegment = segments.find(
-        (segment) =>
-          previousElapsedMs >= segment.startElapsedMs &&
-          previousElapsedMs < segment.endElapsedMs
-      );
+      const activeTravelSegment = findActiveTravelSegment(segments, previousElapsedMs);
 
       if (activeTravelSegment && nextElapsedMs >= activeTravelSegment.endElapsedMs) {
         elapsedPlaybackMs = activeTravelSegment.endElapsedMs;
@@ -259,10 +387,23 @@ export function createPlayback({
   }
 
   return {
+    /**
+     * Resets playback to the beginning and renders the first frame.
+     *
+     * Parameters: none.
+     * Returns: nothing.
+     */
     renderInitialFrame() {
       elapsedPlaybackMs = 0;
       emitFrame();
     },
+
+    /**
+     * Starts playback if paused, or pauses playback if already playing.
+     *
+     * Parameters: none.
+     * Returns: nothing.
+     */
     toggle() {
       if (isPlaying) {
         stop();
@@ -278,13 +419,35 @@ export function createPlayback({
       lastFrameTime = 0;
       animationFrameId = requestAnimationFrame(tick);
     },
+
+    /**
+     * Pauses playback without changing the current progress.
+     *
+     * Parameters: none.
+     * Returns: nothing.
+     */
     pause() {
       stop();
     },
+
+    /**
+     * Moves playback to a percentage of the total timeline.
+     *
+     * Parameters:
+     * - percent: a number from 0 to 100.
+     * Returns: nothing.
+     */
     seekByPercent(percent) {
       elapsedPlaybackMs = (Math.max(0, Math.min(percent, 100)) / 100) * totalDurationMs;
       emitFrame();
     },
+
+    /**
+     * Gets the current playback progress as a percentage.
+     *
+     * Parameters: none.
+     * Returns: a number from 0 to 100.
+     */
     getProgressPercent() {
       return (elapsedPlaybackMs / totalDurationMs) * 100;
     },
