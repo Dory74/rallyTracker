@@ -1,47 +1,153 @@
-[{
+[
+  {
     "id": 1,
     "locationAddress": "101 Neville Rd, London, UK",
-    "locationLat": 51.90755879104934, 
+    "locationLat": 51.90755879104934,
     "locationLng": -0.44337945298912335,
-    "locationDate": "2024-06-18",
-    "locationTime": "17:00",
-    "locationNotes": ["Where the mighty Fabia was aquired"],
-    "locationImage": ["fabia.jpg"],
+    "locationDate": "2026-06-18",
+    "locationTime": "16:00",
+    "locationNotes": [
+      "Where the mighty Fabia was aquired"
+    ],
+    "locationImage": [
+      "fabia.jpg"
+    ],
     "entryOwner": "Blake Smith"
-},
-{
+  },
+  {
     "id": 2,
     "locationAddress": "270 Marsh Rd, Leagrave, Luton LU3 2TU",
-    "locationLat": 51.907406904016376, 
-    "locationLng": -0.45711922163256313, 
-    "locationDate": "2024-06-18",
+    "locationLat": 51.907406904016376,
+    "locationLng": -0.45711922163256313,
+    "locationDate": "2026-06-18",
     "locationTime": "17:00",
-    "locationNotes": ["Where the boys waited for a few hours try to figure insurance"],
-    "locationImage": ["fabia.jpg"],
+    "locationNotes": [
+      "Where the boys waited for a few hours try to figure insurance"
+    ],
+    "locationImage": [
+      "fabia.jpg"
+    ],
     "entryOwner": "Blake Smith"
-    
-},
-{
+  },
+  {
     "id": 3,
     "locationAddress": "6 Pike Cl, Aldershot GU11 2QS",
-    "locationLat": 51.25086542874547, 
-    "locationLng": -0.7502347219842235, 
-    "locationDate": "2024-06-18",
+    "locationLat": 51.25086542874547,
+    "locationLng": -0.7502347219842235,
+    "locationDate": "2026-06-18",
     "locationTime": "19:00",
-    "locationNotes": ["Where the boys meet Jhonny Fisdher, shout out to the lad for helping us out with the roof basket "],
-    "locationImage": ["fabia.jpg"],
+    "locationNotes": [
+      "Where the boys meet Jhonny Fisdher, shout out to the lad for helping us out with the roof basket "
+    ],
+    "locationImage": [
+      "fabia.jpg"
+    ],
     "entryOwner": "Blake Smith"
-    
-},
-{
+  },
+  {
     "id": 4,
     "locationAddress": "10 Montague Rd, London, UK",
     "locationLat": 50.996717014011836,
     "locationLng": -0.7296859101249188,
-    "locationDate": "2024-06-18",
+    "locationDate": "2026-06-18",
     "locationTime": "20:30",
-    "locationNotes": ["Back to the house where she lay for the next few days until we could get isnurance and drive her"],
-    "locationImage": ["fabia.jpg"],
+    "locationNotes": [
+      "Back to the house where she lay for the next few days until we could get isnurance and drive her. We stay here for a while, so feel free to skip through the tracker"
+    ],
+    "locationImage": [
+      "fabia.jpg"
+    ],
     "entryOwner": "Blake Smith"
-}
+  },
+  {
+    "id": 5,
+    "locationAddress": "",
+    "locationLat": 50.99669000548268,
+    "locationLng": -0.7297288271562227,
+    "locationDate": "2026-07-02",
+    "locationTime": "09:00",
+    "locationNotes": [
+      "Leaving base the amazing team TomTom who put us up while we built the car and got her ready for the trip, departing 09:00, arriving 10:15"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 6,
+    "locationAddress": "",
+    "locationLat": 51.12517397886609,
+    "locationLng": 1.332511934133811,
+    "locationDate": "2026-07-02",
+    "locationTime": "13:30",
+    "locationNotes": [
+      " We have arrived at the ferry, heading over the channel to the great French Republic. Departed 10:15, arriving 13:30"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 7,
+    "locationAddress": "",
+    "locationLat": 50.96675719487697,
+    "locationLng": 1.849871433639661,
+    "locationDate": "2026-07-02",
+    "locationTime": "15:45",
+    "locationNotes": [
+      "We have left the UK, and arrived to our final land mass. It was a rough ferry for some of us given activites the previous night. After some lunch at the beach we are heaading to Belguim to see some sights. Departed 15:45, arriving 19:00"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 8,
+    "locationAddress": "",
+    "locationLat": 50.847305040883015,
+    "locationLng": 4.3527918455895795,
+    "locationDate": "2026-07-02",
+    "locationTime": "19:00",
+    "locationNotes": [
+      "We can all say we have seen some very old buiklsings in the center of Brussels. After a few tricky roading moments we are heading to our first night camping. Departing 19:00, arriving 19:30"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 9,
+    "locationAddress": "",
+    "locationLat": 50.898798241406965,
+    "locationLng": 4.692132358523092,
+    "locationDate": "2026-07-03",
+    "locationTime": "10:00",
+    "locationNotes": [
+      "After a beutifal sunset over Luven and a bumbpy sleep in a garden we are continuing on our journey, tonight the Netherlands. Departed 10:00, arriving 14:30"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 10,
+    "locationAddress": "",
+    "locationLat": 52.42531989026482,
+    "locationLng": 5.074040698798747,
+    "locationDate": "2026-07-04",
+    "locationTime": "11:30",
+    "locationNotes": [
+      "Well Amsterdam was certainly somthing... Off to deutschland we are hopfully spending a few more nights in gardens. Departed 11:30, arriving 19:15 "
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 11,
+    "locationAddress": "",
+    "locationLat": 50.560035666161305,
+    "locationLng": 7.272150870771753,
+    "locationDate": "2026-07-05",
+    "locationTime": "07:15",
+    "locationNotes": [
+      "Arrived at Badenacker garden"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  }
 ]
