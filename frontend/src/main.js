@@ -25,6 +25,22 @@ let playback = null;
 let routeData = null;
 
 /**
+ * Reads the optional maximum playback duration for one recorded spot.
+ *
+ * Parameters: none.
+ * Returns: a millisecond duration, or null when uncapped.
+ */
+function getMaxSpotDurationMs() {
+  const maxSpotDurationHours = Number(import.meta.env.VITE_MAX_SPOT_DURATION_HOURS);
+
+  if (Number.isFinite(maxSpotDurationHours) && maxSpotDurationHours > 0) {
+    return maxSpotDurationHours * 60 * 60 * 1000;
+  }
+
+  return null;
+}
+
+/**
  * Reads the speed input and returns a safe playback speed.
  *
  * Parameters: none.
@@ -127,6 +143,7 @@ function createPlaybackInstance(initialPercent = 0) {
     locations,
     entryDistancesKm: routeData.entryDistancesKm,
     markerDwellMs: MARKER_DWELL_MS,
+    maxSpotDurationMs: getMaxSpotDurationMs(),
     getSpeedMultiplier,
     getPlaybackMode,
     onPlayingChange: updatePlayingState,

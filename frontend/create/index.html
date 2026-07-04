@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="/src/style.css">
+  <script type="module" src="/src/create.js"></script>
+
+  <title>Create Diary Entry | Not So Fabia Rally HQ</title>
+</head>
+
+<body>
+  <main id="top" class="layout">
+    <header class="site-header">
+      <div class="top-strip">
+        <span>NOT SO FABIA DIARY ENTRY TERMINAL</span>
+        <span>GPS PERMISSION REQUIRED FOR AUTO LOCATION</span>
+      </div>
+
+      <div class="hero hero--compact">
+        <div class="hero-copy">
+          <p class="eyebrow">Mongol Rally 2026</p>
+          <h1>Create Diary Entry</h1>
+          <p>
+            Add the latest stop, note, route update, or slightly worrying bit of car news.
+          </p>
+        </div>
+
+        <nav class="quick-links" aria-label="Featured links">
+          <a href="/">Tracker</a>
+          <a class="quick-links__primary" href="#entry-form">Entry Form</a>
+          <a href="https://www.instagram.com/notsofabia/" target="_blank" rel="noreferrer">
+            Instagram
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="create-shell" aria-labelledby="create-heading">
+      <div class="window-title">
+        <span id="create-heading">Diary Entry Builder</span>
+        <span class="window-buttons" aria-hidden="true">_ □ X</span>
+      </div>
+
+      <form id="entry-form" class="entry-form">
+        <div class="entry-form__grid">
+          <label>
+            ID
+            <input id="entry-id" name="id" type="number" min="1" step="1" required>
+          </label>
+
+          <label>
+            Entry Owner
+            <select id="entry-owner" name="entryOwner" required>
+              <option value="Adam">Adam</option>
+              <option value="Ari">Ari</option>
+              <option value="Blake Smith">Blake</option>
+              <option value="Zac">Zac</option>
+            </select>
+          </label>
+
+          <label>
+            Location Date
+            <input id="location-date" name="locationDate" type="date" required>
+          </label>
+
+          <label>
+            Location Time
+            <input id="location-time" name="locationTime" type="time" required>
+          </label>
+
+          <label class="entry-form__wide">
+            Location Address
+            <input id="location-address" name="locationAddress" type="text" autocomplete="street-address">
+          </label>
+
+          <label>
+            Latitude
+            <input id="location-lat" name="locationLat" type="number" step="any" required>
+          </label>
+
+          <label>
+            Longitude
+            <input id="location-lng" name="locationLng" type="number" step="any" required>
+          </label>
+
+          <label class="entry-form__wide">
+            Location Notes
+            <textarea id="location-notes" name="locationNotes" rows="5" required></textarea>
+          </label>
+
+          <label class="entry-form__wide">
+            Location Images
+            <textarea id="location-image" name="locationImage" rows="3"></textarea>
+          </label>
+        </div>
+
+        <div class="entry-form__actions">
+          <button id="refresh-location" type="button">Refresh GPS</button>
+          <button id="append-entry" type="button">Append to Diary</button>
+          <button id="copy-entry" type="button">Copy JSON</button>
+          <button id="download-entry" type="button">Download JSON</button>
+        </div>
+
+        <p id="location-status" class="entry-form__status">Checking location...</p>
+      </form>
+    </section>
+
+    <section class="create-output" aria-labelledby="output-heading">
+      <div class="window-title">
+        <span id="output-heading">Generated JSON Object</span>
+        <span class="window-buttons" aria-hidden="true">_ □ X</span>
+      </div>
+      <pre id="entry-output">{}</pre>
+    </section>
+
+    <footer class="site-footer">
+      <span>© 2026 Not So Fabia</span>
+      <a href="/">Back to tracker</a>
+    </footer>
+  </main>
+</body>
+
+</html>

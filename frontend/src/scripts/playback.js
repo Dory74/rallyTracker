@@ -31,15 +31,34 @@ function createMarkerFrame(distanceKm, entryIndex, timestampMs, locations) {
 }
 
 /**
+ * Caps a real timestamp gap to the configured playback maximum.
+ *
+ * Parameters:
+ * - realTimeGapMs: the real timestamp difference between two locations.
+ * - maxSpotDurationMs: the maximum playback time for one location gap.
+ * Returns: a safe playback duration in milliseconds.
+ */
+function getTravelDurationMs(realTimeGapMs, maxSpotDurationMs) {
+  const safeGapMs = Math.max(realTimeGapMs, 1);
+
+  if (Number.isFinite(maxSpotDurationMs) && maxSpotDurationMs > 0) {
+    return Math.min(safeGapMs, maxSpotDurationMs);
+  }
+
+  return safeGapMs;
+}
+
+/**
  * Builds playback segments that include a short pause at each marker.
  *
  * Parameters:
  * - locations: sorted location entries.
  * - entryDistancesKm: route distances for each location.
  * - markerDwellMs: how long to pause at each marker.
+ * - maxSpotDurationMs: maximum playback duration for one real timestamp gap.
  * Returns: an object containing segments and totalDurationMs.
  */
-function buildDwellSegments(locations, entryDistancesKm, markerDwellMs) {
+function buildDwellSegments(locations, entryDistancesKm, markerDwellMs, maxSpotDurationMs) {
   const segments = [];
   let elapsedMs = 0;
 
@@ -59,7 +78,7 @@ function buildDwellSegments(locations, entryDistancesKm, markerDwellMs) {
     if (index < locations.length - 1) {
       const nextLocation = locations[index + 1];
       const realTimeGapMs = nextLocation.timestampMs - location.timestampMs;
-      const travelDurationMs = Math.max(realTimeGapMs, 1);
+      const travelDurationMs = getTravelDurationMs(realTimeGapMs, maxSpotDurationMs);
 
       segments.push({
         type: 'travel',
@@ -88,9 +107,10 @@ function buildDwellSegments(locations, entryDistancesKm, markerDwellMs) {
  * Parameters:
  * - locations: sorted location entries.
  * - entryDistancesKm: route distances for each location.
+ * - maxSpotDurationMs: maximum playback duration for one real timestamp gap.
  * Returns: an object containing segments and totalDurationMs.
  */
-function buildTravelSegments(locations, entryDistancesKm) {
+function buildTravelSegments(locations, entryDistancesKm, maxSpotDurationMs) {
   const segments = [];
   let elapsedMs = 0;
 
@@ -98,7 +118,7 @@ function buildTravelSegments(locations, entryDistancesKm) {
     const currentLocation = locations[index];
     const nextLocation = locations[index + 1];
     const realTimeGapMs = nextLocation.timestampMs - currentLocation.timestampMs;
-    const travelDurationMs = Math.max(realTimeGapMs, 1);
+    const travelDurationMs = getTravelDurationMs(realTimeGapMs, maxSpotDurationMs);
 
     segments.push({
       type: 'travel',
@@ -270,6 +290,7 @@ export function createPlayback(config) {
   const locations = config.locations;
   const entryDistancesKm = config.entryDistancesKm;
   const markerDwellMs = config.markerDwellMs || MARKER_DWELL_MS;
+  const maxSpotDurationMs = config.maxSpotDurationMs;
   const onFrame = config.onFrame;
   const onPlayingChange = config.onPlayingChange;
   const getSpeedMultiplier = config.getSpeedMultiplier;
@@ -279,9 +300,14 @@ export function createPlayback(config) {
   let segmentData = null;
 
   if (playbackMode === PLAYBACK_MODES.stopAtMarkers) {
-    segmentData = buildTravelSegments(locations, entryDistancesKm);
+    segmentData = buildTravelSegments(locations, entryDistancesKm, maxSpotDurationMs);
   } else {
-    segmentData = buildDwellSegments(locations, entryDistancesKm, effectiveMarkerDwellMs);
+    segmentData = buildDwellSegments(
+      locations,
+      entryDistancesKm,
+      effectiveMarkerDwellMs,
+      maxSpotDurationMs
+    );
   }
 
   const segments = segmentData.segments;

@@ -33,6 +33,8 @@ a:hover {
 a:focus-visible,
 button:focus-visible,
 input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
 .toggle:focus-within,
 .donation-popout:focus-visible {
   outline: 4px solid #ffea00;
@@ -64,10 +66,8 @@ p {
 }
 
 .site-header,
-.start-here,
 .tracker-shell,
 .preview-card,
-.gallery-section,
 .team-message,
 .site-footer {
   border: 3px solid #12003d;
@@ -233,6 +233,10 @@ p {
   font-weight: 700;
 }
 
+.hero--compact .hero-copy p {
+  max-width: 560px;
+}
+
 .eyebrow,
 .card-kicker {
   margin: 0 0 8px;
@@ -288,54 +292,113 @@ p {
   background: #ffea00 !important;
 }
 
-.start-here {
-  margin-bottom: 18px;
-  padding: 16px;
-  background: #fff7d7;
+.tracker-shell {
+  margin-bottom: 20px;
+  background: #d7d7d7;
 }
 
-.start-here__grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 12px;
+.create-shell,
+.create-output {
+  margin-bottom: 20px;
+  background: #d7d7d7;
+  border: 3px solid #12003d;
+  box-shadow: 7px 7px 0 #000000;
 }
 
-.start-card {
-  display: grid;
-  min-height: 112px;
+.entry-form {
   padding: 14px;
-  align-content: start;
-  gap: 8px;
-  background: #ffe6f2;
-  border: 3px outset #ffffff;
+  background: #ffe9a6;
+  border-top: 2px solid #ffffff;
+  border-left: 2px solid #ffffff;
+  border-right: 2px solid #6b6b6b;
+  border-bottom: 2px solid #6b6b6b;
+}
+
+.entry-form__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.entry-form label {
+  display: grid;
+  gap: 7px;
   color: #12003d;
-  text-decoration: none;
-}
-
-.start-card:visited {
-  color: #12003d;
-}
-
-.start-card:hover {
-  background: #dff7ff;
-  color: #12003d;
-}
-
-.start-card--donate {
-  background: #daf7c2;
-}
-
-.start-card__label {
-  color: #d6006f;
   font-family: 'Courier New', monospace;
   font-size: 13px;
   font-weight: 900;
   text-transform: uppercase;
 }
 
-.tracker-shell {
-  margin-bottom: 20px;
-  background: #d7d7d7;
+.entry-form input,
+.entry-form select,
+.entry-form textarea {
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 44px;
+  padding: 9px 10px;
+  background: #ffffff;
+  border: 3px inset #d7d7d7;
+  color: #12003d;
+  font: 700 15px Verdana, Arial, sans-serif;
+}
+
+.entry-form textarea {
+  resize: vertical;
+  min-height: 108px;
+  line-height: 1.45;
+}
+
+.entry-form__wide {
+  grid-column: 1 / -1;
+}
+
+.entry-form__actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 14px;
+}
+
+.entry-form__actions button {
+  min-height: 44px;
+  padding: 9px 12px;
+  background: #ffea00;
+  border: 3px outset #ffffff;
+  color: #12003d;
+  font: 900 14px Verdana, Arial, sans-serif;
+  cursor: pointer;
+}
+
+.entry-form__actions button:hover {
+  background: #00ff66;
+}
+
+.entry-form__actions button:active {
+  border-style: inset;
+}
+
+.entry-form__status {
+  margin: 14px 0 0;
+  padding: 8px 10px;
+  background: #12003d;
+  color: #00ff66;
+  font-family: 'Courier New', monospace;
+  font-weight: 700;
+}
+
+.create-output pre {
+  margin: 0;
+  min-height: 220px;
+  padding: 14px;
+  overflow: auto;
+  background: #12003d;
+  color: #00ff66;
+  border-top: 2px solid #ffffff;
+  font-family: 'Courier New', monospace;
+  font-size: 14px;
+  line-height: 1.5;
+  white-space: pre-wrap;
 }
 
 .tracker-intro {
@@ -735,7 +798,6 @@ p {
   min-height: 180px;
 }
 
-.gallery-section,
 .team-message {
   margin-bottom: 20px;
   padding: 18px;
@@ -744,53 +806,6 @@ p {
 
 .section-heading {
   margin-bottom: 14px;
-}
-
-.gallery-grid {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 12px;
-}
-
-.gallery-grid figure {
-  margin: 0;
-  padding: 8px;
-  background: #ffe9a6;
-  border: 2px solid #12003d;
-}
-
-.gallery-grid img {
-  display: block;
-  width: 100%;
-  aspect-ratio: 1;
-  object-fit: cover;
-  border: 2px inset #d7d7d7;
-}
-
-.gallery-grid figcaption {
-  margin-top: 8px;
-  font-family: 'Courier New', monospace;
-  font-size: 12px;
-  font-weight: 700;
-}
-
-.upload-placeholder {
-  display: grid;
-  place-items: center;
-  min-height: 220px;
-  background: repeating-linear-gradient(
-    45deg,
-    #ffffff,
-    #ffffff 10px,
-    #d7d7d7 10px,
-    #d7d7d7 20px
-  );
-  text-align: center;
-}
-
-.upload-placeholder span {
-  font-size: 72px;
-  line-height: 1;
 }
 
 .team-message {
@@ -845,6 +860,18 @@ p {
   color: #00ff66;
 }
 
+.site-footer__year,
+.site-footer__year:visited {
+  color: inherit;
+  font-weight: inherit;
+  text-decoration: none;
+}
+
+.site-footer__year:hover {
+  color: inherit;
+  text-decoration: underline;
+}
+
 @media (max-width: 900px) {
   .donation-popout {
     position: static;
@@ -865,10 +892,14 @@ p {
   }
 
   .hero,
-  .start-here__grid,
   .content-grid,
+  .entry-form__grid,
   .team-message {
     grid-template-columns: 1fr;
+  }
+
+  .entry-form__wide {
+    grid-column: auto;
   }
 
   .team-note--wide {
@@ -879,9 +910,6 @@ p {
     grid-template-columns: 1fr;
   }
 
-  .gallery-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
 }
 
 @media (max-width: 560px) {
@@ -913,13 +941,11 @@ p {
 
   .controls button,
   .controls input,
+  .entry-form__actions button,
   .toggle,
   .card-link,
   .big-button {
     min-height: 48px;
   }
 
-  .gallery-grid {
-    grid-template-columns: 1fr;
-  }
 }
