@@ -7,7 +7,7 @@
     "locationDate": "2026-06-18",
     "locationTime": "16:00",
     "locationNotes": [
-      "Where the mighty Fabia was aquired"
+      "Where the mighty Fabia was acquired"
     ],
     "locationImage": [
       "fabia.jpg"
@@ -22,7 +22,7 @@
     "locationDate": "2026-06-18",
     "locationTime": "17:00",
     "locationNotes": [
-      "Where the boys waited for a few hours try to figure insurance"
+      "Where the boys waited for a few hours trying to figure out insurance"
     ],
     "locationImage": [
       "fabia.jpg"
@@ -37,7 +37,7 @@
     "locationDate": "2026-06-18",
     "locationTime": "19:00",
     "locationNotes": [
-      "Where the boys meet Jhonny Fisdher, shout out to the lad for helping us out with the roof basket "
+      "Where the boys met Johnny Fisher, shout out to the lad for helping us out with the roof basket"
     ],
     "locationImage": [
       "fabia.jpg"
@@ -52,7 +52,7 @@
     "locationDate": "2026-06-18",
     "locationTime": "20:30",
     "locationNotes": [
-      "Back to the house where she lay for the next few days until we could get isnurance and drive her. We stay here for a while, so feel free to skip through the tracker"
+      "Back to the house where she lay for the next few days until we could get insurance and drive her. We stay here for a while, so feel free to skip through the tracker"
     ],
     "locationImage": [
       "fabia.jpg"
@@ -93,7 +93,7 @@
     "locationDate": "2026-07-02",
     "locationTime": "15:45",
     "locationNotes": [
-      "We have left the UK, and arrived to our final land mass. It was a rough ferry for some of us given activites the previous night. After some lunch at the beach we are heaading to Belguim to see some sights. Departed 15:45, arriving 19:00"
+      "We have left the UK, and arrived at our final land mass. It was a rough ferry for some of us given activities the previous night. After some lunch at the beach we are heading to Belgium to see some sights. Departed 15:45, arriving 19:00"
     ],
     "locationImage": [],
     "entryOwner": "Blake"
@@ -106,7 +106,7 @@
     "locationDate": "2026-07-02",
     "locationTime": "19:00",
     "locationNotes": [
-      "We can all say we have seen some very old buiklsings in the center of Brussels. After a few tricky roading moments we are heading to our first night camping. Departing 19:00, arriving 19:30"
+      "We can all say we have seen some very old buildings in the center of Brussels. After a few tricky driving moments we are heading to our first night camping. Departing 19:00, arriving 19:30"
     ],
     "locationImage": [],
     "entryOwner": "Blake"
@@ -119,7 +119,7 @@
     "locationDate": "2026-07-03",
     "locationTime": "10:00",
     "locationNotes": [
-      "After a beutifal sunset over Luven and a bumbpy sleep in a garden we are continuing on our journey, tonight the Netherlands. Departed 10:00, arriving 14:30"
+      "After a beautiful sunset over Leuven and a bumpy sleep in a garden we are continuing on our journey, tonight the Netherlands. Departed 10:00, arriving 14:30"
     ],
     "locationImage": [],
     "entryOwner": "Blake"
@@ -132,7 +132,7 @@
     "locationDate": "2026-07-04",
     "locationTime": "11:30",
     "locationNotes": [
-      "Well Amsterdam was certainly somthing... Off to deutschland we are hopfully spending a few more nights in gardens. Departed 11:30, arriving 19:15 "
+      "Well Amsterdam was certainly something... Off to Deutschland, we are hopefully spending a few more nights in gardens. Departed 11:30, arriving 19:15"
     ],
     "locationImage": [],
     "entryOwner": "Blake"
@@ -166,12 +166,12 @@
   {
     "id": 13,
     "locationAddress": "",
-    "locationLat": 47.641929 ,
+    "locationLat": 47.641929,
     "locationLng": 8.059394,
     "locationDate": "2026-07-05",
     "locationTime": "17:30",
     "locationNotes": [
-      "After seeing some of the amazing alps, we have arrived in a field... Yes we are sleeping in a field down a gravel forestry road, but my god, is this one of the most beautifal fields I have ever been in. Fitted out with hand crafted wooden chairs and table, with a butiful fire pit and provided fire wood."
+      "After seeing some of the amazing Alps, we have arrived in a field... Yes we are sleeping in a field down a gravel forestry road, but my god, is this one of the most beautiful fields I have ever been in. Fitted out with handcrafted wooden chairs and table, with a beautiful fire pit and provided firewood."
     ],
     "locationImage": [],
     "entryOwner": "Blake"
@@ -184,7 +184,7 @@
     "locationDate": "2026-07-06",
     "locationTime": "12:30",
     "locationNotes": [
-      "That field did not dissapoint, off into the alps hopfully we can find a place to stay."
+      "That field did not disappoint, off into the Alps hopefully we can find a place to stay."
     ],
     "locationImage": [],
     "entryOwner": "Blake"
@@ -207,10 +207,10 @@
     "locationAddress": "",
     "locationLat": 47.3649424607073,
     "locationLng": 9.325587228354241,
-    "locationDate": "2026-07-06",
+    "locationDate": "2026-07-06`",
     "locationTime": "17:30",
     "locationNotes": [
-      "A bit of a bumpy sleep but we had a beutifal butter chicken cooked over a fire, and some interestiug liquor from our host."
+      "A bit of a bumpy sleep but we had a beautiful butter chicken cooked over a fire, and some interesting liquor from our host."
     ],
     "locationImage": [],
     "entryOwner": "Blake"
@@ -218,12 +218,12 @@
   {
     "id": 17,
     "locationAddress": "",
-    "locationLat": 47.4311160,
-    "locationLng": 11.7364730,
+    "locationLat": 47.431116,
+    "locationLng": 11.736473,
     "locationDate": "2026-07-07",
     "locationTime": "17:30",
     "locationNotes": [
-      "After an incredable day driving through valyes and mountain switchbacks, we have stopped for a dip in a glacial storage pool"
+      "After an incredible day driving through valleys and mountain switchbacks, we have stopped for a dip in a glacial storage pool"
     ],
     "locationImage": [],
     "entryOwner": "Blake"
@@ -231,7 +231,7 @@
   {
     "id": 18,
     "locationAddress": "",
-    "locationLat": 47.99199257493361, 
+    "locationLat": 47.99199257493361,
     "locationLng": 12.180513021030464,
     "locationDate": "2026-07-07",
     "locationTime": "19:30",
@@ -240,5 +240,915 @@
     ],
     "locationImage": [],
     "entryOwner": "Blake"
+  },
+  {
+    "id": 19,
+    "locationAddress": "",
+    "locationLat": 47.99860710699503,
+    "locationLng": 12.155016325793921,
+    "locationDate": "2026-07-08",
+    "locationTime": "10:07",
+    "locationNotes": [
+      "Just left our German friend and on the way back to Austria, I think we are seeing a castle along the way."
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 20,
+    "locationAddress": "",
+    "locationLat": 47.846705,
+    "locationLng": 12.567322,
+    "locationDate": "2026-07-08",
+    "locationTime": "17:00",
+    "locationNotes": [
+      "Another quick dip in a beautiful lake. This time with a small jump and rope swing which and many “attempts” at being used, with a few being successful. Now off to our Austrian garden where apparently we have dinner being cooked!!!"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 21,
+    "locationAddress": "",
+    "locationLat": 48.47022548481548,
+    "locationLng": 14.045642716990555,
+    "locationDate": "2026-07-08",
+    "locationTime": "19:36",
+    "locationNotes": [
+      "Holy moly, this may be the coolest place we have stayed the whole time. Up in Austria near the Chezch border over looking pastures ready to be harvested. As we settle in roasting dinner over the fire admits to is beautiful sunset excited to rest our heads inside on a real mattress."
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 22,
+    "locationAddress": "",
+    "locationLat": 48.32906358518543,
+    "locationLng": 14.1953493985701,
+    "locationDate": "2026-07-09",
+    "locationTime": "11:10",
+    "locationNotes": [
+      "Holy moly was Joe amazing, we had one of our best nights yet in Austria. Now after some local marmalade for breakfast we are heading to do some washing and figure out where we are sleeping tonight"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 23,
+    "locationAddress": "",
+    "locationLat": 48.449028457952,
+    "locationLng": 14.783793458798414,
+    "locationDate": "2026-07-09",
+    "locationTime": "17:37",
+    "locationNotes": [
+      "OMG!!!!! She has a name, I would like to welcome everyone to Skittles our mighty rainbow Fabia. If you see us parked up, come have a chat and taste the Rainbow"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 24,
+    "locationAddress": "",
+    "locationLat": 48.72319342115559,
+    "locationLng": 14.8994733884521,
+    "locationDate": "2026-07-09",
+    "locationTime": "18:14",
+    "locationNotes": [
+      "Once again we have arrived at another incredible garden. The hospitality we have been shown is incredible. We are close to the start of the rally, only 2 days away at this point, final preparations have been done just the formality of getting to the start line at this point"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 25,
+    "locationAddress": "",
+    "locationLat": 48.66041039175712,
+    "locationLng": 14.996274925068773,
+    "locationDate": "2026-07-10",
+    "locationTime": "09:52",
+    "locationNotes": [
+      "Last night we stayed with a lovely Austrian family, Ewald and co. They invited us for breakfast this morning filled with fresh breads, pastry’s, cheeses and delicious coffee. The kindness and generosity of the family’s we’re staying with is absolutely amazing. We’re off to find some big ol cliffs to jump off before making our way into Prague. It’s the day before the madness truly begins."
+    ],
+    "locationImage": [],
+    "entryOwner": "Zac"
+  },
+  {
+    "id": 26,
+    "locationAddress": "",
+    "locationLat": 47.1594184,
+    "locationLng": 9.553635,
+    "locationDate": "2026-07-07",
+    "locationTime": "10:15",
+    "locationNotes": [
+      "A bit of an after the fact entry here, but we were in Liechtenstein. I think we said Liechtenstein about 100 times that day. It was amazing, the whole 40 minutes we spent there, and we all got another country on our Been, now we will all just have the Luxembourg gap"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 27,
+    "locationAddress": "",
+    "locationLat": 48.58918482431386,
+    "locationLng": 15.317956650696745,
+    "locationDate": "2026-07-10",
+    "locationTime": "12:18",
+    "locationNotes": [
+      "Another little swim along the way, hitting some cliffs, Adam with a new PB and Zac trying to remember how to backflip."
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 28,
+    "locationAddress": "",
+    "locationLat": 49.842972351220915,
+    "locationLng": 14.386931746913406,
+    "locationDate": "2026-07-10",
+    "locationTime": "19:03",
+    "locationNotes": [
+      "Skittles had its first little bump today, in other news we are In Czech and are sleeping in the bushes"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 29,
+    "locationAddress": "",
+    "locationLat": 49.88201210886409,
+    "locationLng": 14.38779422146651,
+    "locationDate": "2026-07-11",
+    "locationTime": "10:23",
+    "locationNotes": [
+      "What a lovely night in Czech, we had a nice dinner on the side of the road, meet some local kids and shared a meal. Then in the morning had some cheesecake and coffee from our lovely hosts."
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 30,
+    "locationAddress": "",
+    "locationLat": 50.05386756316008,
+    "locationLng": 14.068896526305691,
+    "locationDate": "2026-07-12",
+    "locationTime": "10:58",
+    "locationNotes": [
+      "Well, I may have potentially forgotten an entry at Junk Town… who the fuck cares. After an incredible welcome party and meeting some amazing teams we are setting off through the Czech forest on our way to Budapest."
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 31,
+    "locationAddress": "",
+    "locationLat": 47.04911773521887,
+    "locationLng": 18.023404211099834,
+    "locationDate": "2026-07-13",
+    "locationTime": "20:30",
+    "locationNotes": [
+      "We’ve slept in some fields, but this quite truly is a field. That’s ok we’ve got skittles to mow down this 2 feet high grass."
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 32,
+    "locationAddress": "",
+    "locationLat": 47.04912503532256,
+    "locationLng": 18.02341678726341,
+    "locationDate": "2026-07-13",
+    "locationTime": "08:14",
+    "locationNotes": [
+      "First night of the rally, and first night of proper rain while cooking. Although cloths are wet, vibes are high and we are ready to get on the road to Romania."
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 33,
+    "locationAddress": "",
+    "locationLat": 45.75434794378523,
+    "locationLng": 24.166876726677092,
+    "locationDate": "2026-07-13",
+    "locationTime": "20:10",
+    "locationNotes": [
+      "I see a lot of fields in our future… After the most boring day so far, we have arrived in another field this time in Romania. Tmrws plan is to cross the mountain range and hopefully do some touristy things"
+    ],
+    "locationImage": [],
+    "entryOwner": "Adam"
+  },
+  {
+    "id": 34,
+    "locationAddress": "",
+    "locationLat": 45.719479030793124,
+    "locationLng": 24.32912901707278,
+    "locationDate": "2026-07-14",
+    "locationTime": "07:55",
+    "locationNotes": [
+      "After a meetup and planning session with TeamTomTom we are heading off to do a Romanian mountain pass and hopfully have a lake shower along the way. We may also meet up with some other teams."
+    ],
+    "locationImage": [],
+    "entryOwner": "Adam"
+  },
+  {
+    "id": 35,
+    "locationAddress": "",
+    "locationLat": 45.292508195699625,
+    "locationLng": 25.138457678017975,
+    "locationDate": "2026-07-14",
+    "locationTime": "15:43",
+    "locationNotes": [
+      "On the way to what we now know as not draculas castle. So we are turning around and ending up somewhere?? Not really sure but we are following someone who should know what they are doing"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 36,
+    "locationAddress": "",
+    "locationLat": 45.51611133087365,
+    "locationLng": 25.369496505591034,
+    "locationDate": "2026-07-14",
+    "locationTime": "17:48",
+    "locationNotes": [
+      "Actually we are at Dracula’s castle, although we didn’t go in we have got a Romanian souvenir for the car and just need to find somewhere to sleep…"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 37,
+    "locationAddress": "",
+    "locationLat": 45.64022865753235,
+    "locationLng": 25.59109025992292,
+    "locationDate": "2026-07-14",
+    "locationTime": "20:00",
+    "locationNotes": [
+      "After nearly two weeks of camping we caved and have finally gotten our first room. The rain was pouring down, we were all a little cranky and with a big day on the road ahead of us a shower and comfy sleep was in order. As a bonus we got to explore the beautiful city of Brosov."
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 38,
+    "locationAddress": "",
+    "locationLat": 45.60923308050719,
+    "locationLng": 25.657955984095487,
+    "locationDate": "2026-07-15",
+    "locationTime": "09:35",
+    "locationNotes": [
+      "Heading off from our comfy beds and warm showers for a serious day off trotting. After a bit of math we decided that today we are gonna crunch some miles and try to make it to the Turkey border for tonight"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 39,
+    "locationAddress": "",
+    "locationLat": 43.013694419466205,
+    "locationLng": 25.5306025145463,
+    "locationDate": "2026-07-15",
+    "locationTime": "16:25",
+    "locationNotes": [
+      "A bit of a recap. Byron with team hondarari got denied so we have to figure out somthing new for the border. Because technically you need the registered owner of the car to be a resident of the country the car is registered in. They have a 15 day ban from Turkey. The idea is to meet up with team down under and tackle the border crossing as soon as possible."
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 40,
+    "locationAddress": "",
+    "locationLat": 42.73588931173169,
+    "locationLng": 25.394948892904804,
+    "locationDate": "2026-07-15",
+    "locationTime": "17:56",
+    "locationNotes": [
+      "I think we have a plan, but are trying to distract our selfs so here we are, looking at some concrete ufos???"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 41,
+    "locationAddress": "",
+    "locationLat": 41.71774954671053,
+    "locationLng": 26.34916286581788,
+    "locationDate": "2026-07-15",
+    "locationTime": "22:48",
+    "locationNotes": [
+      "Nerves are tense as we wait in line for the border crossing into Turkey. Hope everything goes alright…"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 42,
+    "locationAddress": "",
+    "locationLat": 41.54999981224088,
+    "locationLng": 26.822204133036593,
+    "locationDate": "2026-07-16",
+    "locationTime": "02:00",
+    "locationNotes": [
+      "Holly Molly we made it through. Welcome to Turkey I guess. After a tense border crossing we stayed at a field with down under prepared."
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 43,
+    "locationAddress": "",
+    "locationLat": 41.54966314395525,
+    "locationLng": 26.82198560570326,
+    "locationDate": "2026-07-16",
+    "locationTime": "10:03",
+    "locationNotes": [
+      "After a night in the field next to the lake we start our mission in Turkey, first stop Antalya."
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 44,
+    "locationAddress": "",
+    "locationLat": 38.0936161977052,
+    "locationLng": 30.841385882572784,
+    "locationDate": "2026-07-16",
+    "locationTime": "22:54",
+    "locationNotes": [
+      "Another big day on the road. A few stresses along the way but that’s what we all signed up for. Another field tonight this time above a lake, we drove through one of the most beautiful roads… in the complete dark… But it’s an early morning tmrw so some sunset views are in order"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 45,
+    "locationAddress": "",
+    "locationLat": 37.86925564107445,
+    "locationLng": 30.66409675905404,
+    "locationDate": "2026-07-17",
+    "locationTime": "07:21",
+    "locationNotes": [
+      "I really need to remember to do this before we leave the campsite… But an early rise for the tram this morning to watch the sunrise(just Blake) and hit the road early. Down to Antalya for a swim and some relaxation"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 46,
+    "locationAddress": "",
+    "locationLat": 36.86481333693011,
+    "locationLng": 30.727985791056646,
+    "locationDate": "2026-07-17",
+    "locationTime": "12:10",
+    "locationNotes": [
+      "A trip down memory lane and a stolastic calendar…"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 47,
+    "locationAddress": "",
+    "locationLat": 37.10633533795996,
+    "locationLng": 31.07443066763153,
+    "locationDate": "2026-07-17",
+    "locationTime": "22:13",
+    "locationNotes": [
+      "A lot has happened today. Some bad news midday that kinda took over our relaxation time. Then a beautiful swim in the med, and some touristy strolls through the bazaars. Then onto our campsite, even though it said 4x4 recommended we thought we would be fine, turns out we were a bit over confident. We made it here anyway, even though we went up the wrong road for half an hour… And now our cooker is broken so no dinner tonight."
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 48,
+    "locationAddress": "",
+    "locationLat": 36.92454298845689,
+    "locationLng": 31.029724516676037,
+    "locationDate": "2026-07-18",
+    "locationTime": "13:20",
+    "locationNotes": [
+      "Turns out the cheap eBay cooker isn’t the most reliable thing ever. So after a very hungry sleep and nearly 2 hours of battling we managed to have some cheesy scrambled eggs for breakfast, then a beautiful water fall lagoon swim. Off back to Antalya to pick up some new boots for skittles and potentially a spare clutch."
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 49,
+    "locationAddress": "",
+    "locationLat": 36.860412030024015,
+    "locationLng": 30.955531214658247,
+    "locationDate": "2026-07-18",
+    "locationTime": "20:02",
+    "locationNotes": [
+      "She’s got new boots. After spending a chunk of change skittles has some new 195/60 which should help on some of those Kazakhstan roads (fingers crossed 🤞). Didn’t manage to get a new clutch or fuel filter, but did change the oil and replaced the filter with a spare that we had from the uk. Another field tonight, this time with sand, and wasps… a lot of wasps. But I think the plan for tomorrow is to get the heck out of Antalya and this 40 degree heat"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 50,
+    "locationAddress": "",
+    "locationLat": 37.60301794902797,
+    "locationLng": 31.477273609415963,
+    "locationDate": "2026-07-19",
+    "locationTime": "20:00",
+    "locationNotes": [
+      "Ummm, not really sure what we did today. Some shopping, got an extra tent, some cloths, and then a campsite. With yet another non swimable lake"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 51,
+    "locationAddress": "",
+    "locationLat": 38.643287849519275,
+    "locationLng": 34.83042423183954,
+    "locationDate": "2026-07-21",
+    "locationTime": "08:47",
+    "locationNotes": [
+      "I forgot a few entries I think. But we spent last night in Cappadocia and watched the balloons at sunrise with a few other teams. While trying to make coffee Zac turned himself into a human torch so potentially on the hunt for a new cooker today. Down to Tuz lake today I think"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 52,
+    "locationAddress": "",
+    "locationLat": 38.373232244267854,
+    "locationLng": 34.734901475006936,
+    "locationDate": "2026-07-21",
+    "locationTime": "12:40",
+    "locationNotes": [
+      "Stopped in for a stroll in an underground tunnel. And some maintenance on the cooker. Hoping not to have to buy a new one"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 53,
+    "locationAddress": "",
+    "locationLat": 38.96555665458891,
+    "locationLng": 33.681443403662314,
+    "locationDate": "2026-07-21",
+    "locationTime": "18:18",
+    "locationNotes": [
+      "First scare of the rally, driving down a hill and the car stops… won’t go back into gear. Get out and we just smell fuel… Lucky it was just a hose popped off the filter."
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 54,
+    "locationAddress": "",
+    "locationLat": 39.566786075047744,
+    "locationLng": 33.38416211310158,
+    "locationDate": "2026-07-21",
+    "locationTime": "10:16",
+    "locationNotes": [
+      "After a long night of back and forth driving trying to decide where we sleep. Ended up in a dirt fill field???"
+    ],
+    "locationImage": [],
+    "entryOwner": "Adam"
+  },
+  {
+    "id": 55,
+    "locationAddress": "",
+    "locationLat": 39.58625954113862,
+    "locationLng": 33.4008538350774,
+    "locationDate": "2026-07-22",
+    "locationTime": "10:18",
+    "locationNotes": [
+      "A bit of a rough morning today, me and Zac have very disagreeable belly’s, and the sleep wasn’t great considering the pack of wild dogs that where hello my at each other right next door"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 56,
+    "locationAddress": "",
+    "locationLat": 42.04430117660662,
+    "locationLng": 34.92479511113575,
+    "locationDate": "2026-07-22",
+    "locationTime": "18:04",
+    "locationNotes": [
+      "It has been a long day. With me and Zac feeling unwell and a 6hr drive. But we’ve arrived at our camp for the night and finally get back to the ocean for a swim. Our cooker is playing up again so sausages on the fire I think."
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 57,
+    "locationAddress": "",
+    "locationLat": 41.28834792402436,
+    "locationLng": 36.336048531092985,
+    "locationDate": "2026-07-23",
+    "locationTime": "20:11",
+    "locationNotes": [
+      "In Samsun tonight. We cheated and got a hotel. But good we did as some of the team has come down with a tummy bug. But a warm shower and cardboard bed can go along way. Going to buy a new cooker tmrw."
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 58,
+    "locationAddress": "",
+    "locationLat": 40.909358505197716,
+    "locationLng": 35.937505736980526,
+    "locationDate": "2026-07-25",
+    "locationTime": "10:31",
+    "locationNotes": [
+      "After two nights at Pera city Otel we are back on the road with skittles. Not really sure where we are going, but trying our best to out run the 50mm of rain that is expected around the northern parts of Turkey today"
+    ],
+    "locationImage": [],
+    "entryOwner": "Adam"
+  },
+  {
+    "id": 59,
+    "locationAddress": "",
+    "locationLat": 40.051551407924336,
+    "locationLng": 38.59705873111997,
+    "locationDate": "2026-07-25",
+    "locationTime": "19:26",
+    "locationNotes": [
+      "After barely escaping the rain we are on a little peninsula by an unswimable lake. Were having a little fire and watching some fire works in the distance"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 60,
+    "locationAddress": "",
+    "locationLat": 39.69539660698013,
+    "locationLng": 38.578132892783316,
+    "locationDate": "2026-07-26",
+    "locationTime": "11:51",
+    "locationNotes": [
+      "I am really bad at remembering to do these when we leave a campsite. But yeah off to do tunnel road today. Other than that just kinda cruising in Turkey for a bit see the sights"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 61,
+    "locationAddress": "",
+    "locationLat": 39.24303925599832,
+    "locationLng": 38.51891649890553,
+    "locationDate": "2026-07-26",
+    "locationTime": "16:28",
+    "locationNotes": [
+      "Drove the death rode and tunnel road and camped down by the river"
+    ],
+    "locationImage": [],
+    "entryOwner": "Adam"
+  },
+  {
+    "id": 62,
+    "locationAddress": "",
+    "locationLat": 39.23948297245556,
+    "locationLng": 38.51400566912278,
+    "locationDate": "2026-07-27",
+    "locationTime": "10:29",
+    "locationNotes": [
+      "After a quick dip in the river we are making our way towards death road. Hoping to drive it tmrw"
+    ],
+    "locationImage": [],
+    "entryOwner": "Adam"
+  },
+  {
+    "id": 63,
+    "locationAddress": "",
+    "locationLat": 40.33608897080978,
+    "locationLng": 40.00038213121939,
+    "locationDate": "2026-07-27",
+    "locationTime": "18:25",
+    "locationNotes": [
+      "Ummmm, yeah just a day of driving really."
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 64,
+    "locationAddress": "",
+    "locationLat": 40.568893458771115,
+    "locationLng": 40.23794804897594,
+    "locationDate": "2026-07-28",
+    "locationTime": "14:03",
+    "locationNotes": [
+      "Driving death road with Cory"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 65,
+    "locationAddress": "",
+    "locationLat": 41.001507933289744,
+    "locationLng": 39.76717860441633,
+    "locationDate": "2026-07-28",
+    "locationTime": "19:14",
+    "locationNotes": [
+      "Another night another field. This time next to an underpass with a sea view. On the menu for tonight chicken and rice. Tmrw trying to get the clutch done as for anything more than that who even knows at this point"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 66,
+    "locationAddress": "",
+    "locationLat": 40.95780280747979,
+    "locationLng": 40.96348950507881,
+    "locationDate": "2026-07-30",
+    "locationTime": "12:04",
+    "locationNotes": [
+      "Can’t remember if I did an entry last night. But we slept in the mountains by a river, tried some fishing and did a polar plunge in the morning"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 67,
+    "locationAddress": "",
+    "locationLat": 41.04356756903347,
+    "locationLng": 41.007308419832036,
+    "locationDate": "2026-07-30",
+    "locationTime": "17:04",
+    "locationNotes": [
+      "We are going up to the mountains today to stay with some Turkish guys in their cabin. Don’t think I will have reception so hopfully I can find the spot later"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 68,
+    "locationAddress": "",
+    "locationLat": 41.04351027314814,
+    "locationLng": 41.00715098174116,
+    "locationDate": "2026-07-31",
+    "locationTime": "09:05",
+    "locationNotes": [
+      "We did indeed go to the mountains and I did not have reception. They gave us dinner we had some drinks and now we are back"
+    ],
+    "locationImage": [],
+    "entryOwner": "Adam"
+  },
+  {
+    "id": 69,
+    "locationAddress": "",
+    "locationLat": 41.179333091480146,
+    "locationLng": 41.85417788482308,
+    "locationDate": "2026-07-31",
+    "locationTime": "13:53",
+    "locationNotes": [
+      "Artvin"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 70,
+    "locationAddress": "",
+    "locationLat": 41.29032715331246,
+    "locationLng": 41.754761775918176,
+    "locationDate": "2026-07-31",
+    "locationTime": "15:23",
+    "locationNotes": [
+      "Just across the river from where this is. A great campsite with a brilliant fire. Adam caught a fish… with his hands not the rod. We learnt our tent isn’t very waterproof, luckily Ari’s fly is."
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 71,
+    "locationAddress": "",
+    "locationLat": 41.30743092861148,
+    "locationLng": 41.73431715000582,
+    "locationDate": "2026-08-01",
+    "locationTime": "13:25",
+    "locationNotes": [
+      "We are now leaving the river campsite, on our way back to Trabzon to jump on a 22hr buss, yayyyy… the campsite was great tho, me and Ari had a standoff spanning many genres"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 72,
+    "locationAddress": "",
+    "locationLat": 40.92053008414687,
+    "locationLng": 40.2323634031894,
+    "locationDate": "2026-08-01",
+    "locationTime": "17:16",
+    "locationNotes": [
+      "Back in Trabzon again tonight. Once again struggling to fire."
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 73,
+    "locationAddress": "",
+    "locationLat": 40.95374002927218,
+    "locationLng": 39.90880576810619,
+    "locationDate": "2026-08-02",
+    "locationTime": "07:51",
+    "locationNotes": [
+      "We left that campsite and off to the buss stop"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 74,
+    "locationAddress": "",
+    "locationLat": 40.99058403006383,
+    "locationLng": 39.75045166856691,
+    "locationDate": "2026-08-02",
+    "locationTime": "09:09",
+    "locationNotes": [
+      "At the buss stop. Waiting to head back to Antalya, might even get to swim in the med again"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 75,
+    "locationAddress": "",
+    "locationLat": 41.28688543055816,
+    "locationLng": 36.29021761226605,
+    "locationDate": "2026-08-02",
+    "locationTime": "16:15",
+    "locationNotes": [
+      "Back in Samsun, 7 hours down, 15 to go"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 76,
+    "locationAddress": "",
+    "locationLat": 40.53704801565632,
+    "locationLng": 34.92437781648592,
+    "locationDate": "2026-08-02",
+    "locationTime": "18:43",
+    "locationNotes": [
+      "9 hours in"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 77,
+    "locationAddress": "",
+    "locationLat": 39.17052359523568,
+    "locationLng": 34.149074537069154,
+    "locationDate": "2026-08-02",
+    "locationTime": "22:38",
+    "locationNotes": [
+      "13 hours down, 9 to go"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 78,
+    "locationAddress": "",
+    "locationLat": 37.95109736209051,
+    "locationLng": 32.509376540660135,
+    "locationDate": "2026-08-03",
+    "locationTime": "02:18",
+    "locationNotes": [
+      "17 down 5 to go"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 79,
+    "locationAddress": "",
+    "locationLat": 36.753493200124375,
+    "locationLng": 31.62589441732201,
+    "locationDate": "2026-08-03",
+    "locationTime": "06:03",
+    "locationNotes": [
+      "Crack of dawn 6 am, 21 hours done, 1 and a half left, basically feels like a hop skip and a jump. Hopfully we can get on our flight tonight and don’t need to wait around until tmrw"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 80,
+    "locationAddress": "",
+    "locationLat": 36.9212530,
+    "locationLng": 30.6670421,
+    "locationDate": "2026-08-03",
+    "locationTime": "08:00",
+    "locationNotes": [
+      "Got off the buss in Antalya"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 81,
+    "locationAddress": "",
+    "locationLat": 36.8732163,
+    "locationLng": 30.7299483,
+    "locationDate": "2026-08-03",
+    "locationTime": "13:30",
+    "locationNotes": [
+      "Russian visa centre Antalya, got our visas for Russia"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 82,
+    "locationAddress": "",
+    "locationLat": 36.9071662,
+    "locationLng": 30.8016575,
+    "locationDate": "2026-08-03",
+    "locationTime": "17:15",
+    "locationNotes": [
+      "After a swim at the beach and another buss ride we are at the airport ready to head back to Trabzon and finally leave Turkey"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 83,
+    "locationAddress": "",
+    "locationLat": 40.115,
+    "locationLng": 32.991389,
+    "locationDate": "2026-08-03",
+    "locationTime": "21:00",
+    "locationNotes": [
+      "Arrived at Ankara airport, now with a 3 hr layover before heading back to Trabzon and drive over the border to Georgia"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 84,
+    "locationAddress": "",
+    "locationLat": 40.9966834,
+    "locationLng": 39.7798325,
+    "locationDate": "2026-08-04",
+    "locationTime": "01:50",
+    "locationNotes": [
+      "Arrived back in Trabzon. Now another 3 hours until the Georgian border, here we come"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 85,
+    "locationAddress": "",
+    "locationLat": 41.5211589,
+    "locationLng": 41.5490695,
+    "locationDate": "2026-08-04",
+    "locationTime": "05:00",
+    "locationNotes": [
+      "Just walked into Georgia, waiting for the car to come through. Still have a couple of hours of driving ahead to make it down to Tbilisi"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 86,
+    "locationAddress": "",
+    "locationLat": 41.5211589,
+    "locationLng": 41.5490695,
+    "locationDate": "2026-08-04",
+    "locationTime": "09:40",
+    "locationNotes": [
+      "Finally the car has been let through the border and we are on the way to Tbilisi, hopefully going to get some good rest"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 87,
+    "locationAddress": "",
+    "locationLat": 41.7016191,
+    "locationLng": 44.8166117,
+    "locationDate": "2026-08-04",
+    "locationTime": "16:50",
+    "locationNotes": [
+      "We've made it to Tbilisi time to spend a night or two chill out get some shocks for the car drink some wine and get ready for the hard part of the rally."
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 88,
+    "locationAddress": "",
+    "locationLat": 41.7016191,
+    "locationLng": 44.8166117,
+    "locationDate": "2026-08-06",
+    "locationTime": "09:45",
+    "locationNotes": [
+      "Heading out from our lovely beds and shower to see some sights and make our way towards the border."
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
   }
 ]

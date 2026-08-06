@@ -15,6 +15,10 @@ import carIconUrl from '../assets/carIcon.png';
 
 const FOLLOW_TOLERANCE_RATIO = 0.18;
 const FOLLOW_STEP_PX = 10;
+const MIN_MARKER_SCALE = 0.4;
+const MAX_MARKER_SCALE = 1;
+const FULL_SIZE_MARKER_ZOOM = 8;
+const LOW_SIZE_MARKER_ZOOM = 3;
 
 /**
  * Creates a Leaflet icon for the animated car marker.
@@ -217,6 +221,7 @@ export function createMapView(locations) {
   let entryDistancesKm = [];
   let routeReadyCallback = handleMissingRouteCallback;
   let activePopupIndex = null;
+  let markersVisible = true;
 
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
     className: 'retro-map-tiles',
@@ -226,6 +231,43 @@ export function createMapView(locations) {
 
   // The route control is created after markers so the user's entry markers stay visible.
   const routeControl = createRouteControl(map, locations);
+
+  /**
+   * Applies the current marker visibility state to every rendered marker element.
+   *
+   * Parameters: none.
+   * Returns: nothing.
+   */
+  function applyMarkerVisibility() {
+    for (let i = 0; i < locationMarkers.length; i += 1) {
+      const markerElement = locationMarkers[i].getElement();
+
+      if (!markerElement) {
+        continue;
+      }
+
+      markerElement.classList.toggle('retro-location-marker--hidden', !markersVisible);
+    }
+  }
+
+  /**
+   * Updates the marker scale CSS variable so markers shrink when zoomed out,
+   * but never grow larger than their designed size.
+   *
+   * Parameters: none.
+   * Returns: nothing.
+   */
+  function updateMarkerScale() {
+    const zoom = map.getZoom();
+    const zoomRange = FULL_SIZE_MARKER_ZOOM - LOW_SIZE_MARKER_ZOOM;
+    const zoomProgress = (zoom - LOW_SIZE_MARKER_ZOOM) / Math.max(zoomRange, 1);
+    const markerScale = Math.max(
+      MIN_MARKER_SCALE,
+      Math.min(MAX_MARKER_SCALE, zoomProgress)
+    );
+
+    map.getContainer().style.setProperty('--location-marker-scale', String(markerScale));
+  }
 
   /**
    * Does nothing until main.js registers a real route-ready callback.
@@ -363,6 +405,10 @@ export function createMapView(locations) {
   }
 
   routeControl.on('routesfound', handleRoutesFound);
+  map.on('zoomend', updateMarkerScale);
+  map.on('layeradd', applyMarkerVisibility);
+  updateMarkerScale();
+  applyMarkerVisibility();
 
   return {
     /**
@@ -385,6 +431,18 @@ export function createMapView(locations) {
      */
     setFollowProgress(nextValue) {
       shouldFollowProgress = nextValue;
+    },
+
+    /**
+     * Shows or hides entry marker icons while leaving marker popups functional.
+     *
+     * Parameters:
+     * - nextValue: true to show markers, false to hide them.
+     * Returns: nothing.
+     */
+    setMarkerVisibility(nextValue) {
+      markersVisible = nextValue;
+      applyMarkerVisibility();
     },
 
     /**

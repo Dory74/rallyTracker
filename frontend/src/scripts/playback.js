@@ -1,13 +1,12 @@
-export const MARKER_DWELL_MS = 2500;
 export const PLAYBACK_MODES = {
-  dwell: 'dwell',
+  continuous: 'continuous',
   stopAtMarkers: 'stop-at-markers',
 };
 
 /*
  * This file owns playback timing.
  * It turns real entry timestamps into route segments that can be animated.
- * It supports two playback modes: pausing briefly at every marker, or stopping at markers.
+ * It supports two playback modes: continuous travel, or stopping at markers.
  * It reports frame objects to main.js so the map and controls can update.
  */
 
@@ -46,59 +45,6 @@ function getTravelDurationMs(realTimeGapMs, maxSpotDurationMs) {
   }
 
   return safeGapMs;
-}
-
-/**
- * Builds playback segments that include a short pause at each marker.
- *
- * Parameters:
- * - locations: sorted location entries.
- * - entryDistancesKm: route distances for each location.
- * - markerDwellMs: how long to pause at each marker.
- * - maxSpotDurationMs: maximum playback duration for one real timestamp gap.
- * Returns: an object containing segments and totalDurationMs.
- */
-function buildDwellSegments(locations, entryDistancesKm, markerDwellMs, maxSpotDurationMs) {
-  const segments = [];
-  let elapsedMs = 0;
-
-  for (let index = 0; index < locations.length; index += 1) {
-    const location = locations[index];
-
-    segments.push({
-      type: 'stop',
-      startElapsedMs: elapsedMs,
-      endElapsedMs: elapsedMs + markerDwellMs,
-      entryIndex: index,
-      distanceKm: entryDistancesKm[index],
-      timestampMs: location.timestampMs,
-    });
-    elapsedMs += markerDwellMs;
-
-    if (index < locations.length - 1) {
-      const nextLocation = locations[index + 1];
-      const realTimeGapMs = nextLocation.timestampMs - location.timestampMs;
-      const travelDurationMs = getTravelDurationMs(realTimeGapMs, maxSpotDurationMs);
-
-      segments.push({
-        type: 'travel',
-        startElapsedMs: elapsedMs,
-        endElapsedMs: elapsedMs + travelDurationMs,
-        fromIndex: index,
-        toIndex: index + 1,
-        fromDistanceKm: entryDistancesKm[index],
-        toDistanceKm: entryDistancesKm[index + 1],
-        startTimestampMs: location.timestampMs,
-        endTimestampMs: nextLocation.timestampMs,
-      });
-      elapsedMs += travelDurationMs;
-    }
-  }
-
-  return {
-    segments,
-    totalDurationMs: Math.max(elapsedMs, 1),
-  };
 }
 
 /**
@@ -141,38 +87,6 @@ function buildTravelSegments(locations, entryDistancesKm, maxSpotDurationMs) {
 }
 
 /**
- * Finds the segment that contains the current playback time.
- *
- * Parameters:
- * - segments: the playback segments.
- * - elapsedMs: the current playback time.
- * Returns: the matching segment, or the final segment as a fallback.
- */
-function findSegment(segments, elapsedMs) {
-  for (let i = 0; i < segments.length; i += 1) {
-    const segment = segments[i];
-
-    if (elapsedMs >= segment.startElapsedMs && elapsedMs <= segment.endElapsedMs) {
-      return segment;
-    }
-  }
-
-  return segments[segments.length - 1];
-}
-
-/**
- * Creates a frame for a stop segment.
- *
- * Parameters:
- * - segment: a stop segment from buildDwellSegments().
- * - locations: sorted location entries.
- * Returns: a playback frame object.
- */
-function getStopFrame(segment, locations) {
-  return createMarkerFrame(segment.distanceKm, segment.entryIndex, segment.timestampMs, locations);
-}
-
-/**
  * Creates a frame for travel between two entries.
  *
  * Parameters:
@@ -188,7 +102,7 @@ function getTravelFrame(segment, locations, elapsedMs) {
 
   return {
     distanceKm: segment.fromDistanceKm + ((segment.toDistanceKm - segment.fromDistanceKm) * progress),
-    activeEntryIndex: null,
+    activeEntryIndex: segment.fromIndex,
     currentTimestampMs:
       segment.startTimestampMs + ((segment.endTimestampMs - segment.startTimestampMs) * progress),
     currentLocation: locations[segment.toIndex],
@@ -216,6 +130,74 @@ function findActiveTravelSegment(segments, elapsedMs) {
 }
 
 /**
+ * Creates the correct frame for continuous travel mode.
+ *
+ * Parameters:
+ * - segments: travel-only playback segments.
+ * - locations: sorted location entries.
+ * - elapsedMs: the current playback time.
+ * - totalDurationMs: the full playback duration.
+ * Returns: a playback frame object.
+ */
+function getContinuousFrame(segments, locations, elapsedMs, totalDurationMs) {
+  if (segments.length === 0) {
+    return createMarkerFrame(0, 0, locations[0].timestampMs, locations);
+  }
+
+  if (elapsedMs <= 0) {
+    return createMarkerFrame(segments[0].fromDistanceKm, 0, locations[0].timestampMs, locations);
+  }
+
+  if (elapsedMs >= totalDurationMs) {
+    const lastIndex = locations.length - 1;
+    const lastSegment = segments[segments.length - 1];
+
+    return createMarkerFrame(
+      lastSegment.toDistanceKm,
+      lastIndex,
+      locations[lastIndex].timestampMs,
+      locations
+    );
+  }
+
+  for (let i = 0; i < segments.length; i += 1) {
+    const segment = segments[i];
+
+    if (elapsedMs === segment.startElapsedMs) {
+      return createMarkerFrame(
+        segment.fromDistanceKm,
+        segment.fromIndex,
+        segment.startTimestampMs,
+        locations
+      );
+    }
+
+    if (elapsedMs === segment.endElapsedMs) {
+      return createMarkerFrame(
+        segment.toDistanceKm,
+        segment.toIndex,
+        segment.endTimestampMs,
+        locations
+      );
+    }
+
+    if (elapsedMs > segment.startElapsedMs && elapsedMs < segment.endElapsedMs) {
+      return getTravelFrame(segment, locations, elapsedMs);
+    }
+  }
+
+  const fallbackIndex = locations.length - 1;
+  const fallbackSegment = segments[segments.length - 1];
+
+  return createMarkerFrame(
+    fallbackSegment.toDistanceKm,
+    fallbackIndex,
+    locations[fallbackIndex].timestampMs,
+    locations
+  );
+}
+
+/**
  * Creates the correct frame for stop-at-markers mode.
  *
  * Parameters:
@@ -226,6 +208,10 @@ function findActiveTravelSegment(segments, elapsedMs) {
  * Returns: a playback frame object.
  */
 function getStopAtMarkersFrame(segments, locations, elapsedMs, totalDurationMs) {
+  if (segments.length === 0) {
+    return createMarkerFrame(0, 0, locations[0].timestampMs, locations);
+  }
+
   if (elapsedMs <= 0) {
     return createMarkerFrame(segments[0].fromDistanceKm, 0, locations[0].timestampMs, locations);
   }
@@ -289,26 +275,13 @@ function getStopAtMarkersFrame(segments, locations, elapsedMs, totalDurationMs) 
 export function createPlayback(config) {
   const locations = config.locations;
   const entryDistancesKm = config.entryDistancesKm;
-  const markerDwellMs = config.markerDwellMs || MARKER_DWELL_MS;
   const maxSpotDurationMs = config.maxSpotDurationMs;
   const onFrame = config.onFrame;
   const onPlayingChange = config.onPlayingChange;
   const getSpeedMultiplier = config.getSpeedMultiplier;
   const getPlaybackMode = config.getPlaybackMode;
   const playbackMode = getPlaybackMode();
-  const effectiveMarkerDwellMs = markerDwellMs * Math.max(getSpeedMultiplier(), 0.1);
-  let segmentData = null;
-
-  if (playbackMode === PLAYBACK_MODES.stopAtMarkers) {
-    segmentData = buildTravelSegments(locations, entryDistancesKm, maxSpotDurationMs);
-  } else {
-    segmentData = buildDwellSegments(
-      locations,
-      entryDistancesKm,
-      effectiveMarkerDwellMs,
-      maxSpotDurationMs
-    );
-  }
+  const segmentData = buildTravelSegments(locations, entryDistancesKm, maxSpotDurationMs);
 
   const segments = segmentData.segments;
   const totalDurationMs = segmentData.totalDurationMs;
@@ -332,13 +305,7 @@ export function createPlayback(config) {
     if (playbackMode === PLAYBACK_MODES.stopAtMarkers) {
       frame = getStopAtMarkersFrame(segments, locations, clampedElapsedMs, totalDurationMs);
     } else {
-      const segment = findSegment(segments, clampedElapsedMs);
-
-      if (segment.type === 'stop') {
-        frame = getStopFrame(segment, locations);
-      } else {
-        frame = getTravelFrame(segment, locations, clampedElapsedMs);
-      }
+      frame = getContinuousFrame(segments, locations, clampedElapsedMs, totalDurationMs);
     }
 
     onFrame({

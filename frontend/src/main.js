@@ -1,7 +1,6 @@
 import { formatPlaybackTime, getLocations } from './scripts/locations';
 import { createMapView } from './scripts/mapView';
-import { createPlayback, MARKER_DWELL_MS, PLAYBACK_MODES } from './scripts/playback';
-import { updateDonationProgress } from './scripts/donationProgress';
+import { createPlayback, PLAYBACK_MODES } from './scripts/playback';
 
 /*
  * This file wires the app together.
@@ -16,6 +15,7 @@ const mapView = createMapView(locations);
 const playPauseButton = document.getElementById('play-pause');
 const slider = document.getElementById('progress-slider');
 const followCarToggle = document.getElementById('follow-car-toggle');
+const showMarkersToggle = document.getElementById('show-markers-toggle');
 const stopAtMarkerToggle = document.getElementById('stop-at-marker-toggle');
 const speedInput = document.getElementById('speed-multiplier');
 const currentTimeLabel = document.getElementById('current-time');
@@ -80,7 +80,7 @@ function getPlaybackMode() {
     return PLAYBACK_MODES.stopAtMarkers;
   }
 
-  return PLAYBACK_MODES.dwell;
+  return PLAYBACK_MODES.continuous;
 }
 
 /**
@@ -123,6 +123,7 @@ function rebuildPlaybackAtCurrentProgress() {
  */
 function handlePlaybackFrame(frame) {
   mapView.setFollowProgress(followCarToggle.checked);
+  mapView.setMarkerVisibility(showMarkersToggle.checked);
   mapView.renderFrame(frame);
   updatePlaybackUi(frame);
 }
@@ -142,7 +143,6 @@ function createPlaybackInstance(initialPercent = 0) {
   playback = createPlayback({
     locations,
     entryDistancesKm: routeData.entryDistancesKm,
-    markerDwellMs: MARKER_DWELL_MS,
     maxSpotDurationMs: getMaxSpotDurationMs(),
     getSpeedMultiplier,
     getPlaybackMode,
@@ -219,14 +219,24 @@ function handleStopAtMarkerChange() {
   rebuildPlaybackAtCurrentProgress();
 }
 
+/**
+ * Handles marker visibility toggle changes.
+ *
+ * Parameters: none.
+ * Returns: nothing.
+ */
+function handleShowMarkersChange() {
+  mapView.setMarkerVisibility(showMarkersToggle.checked);
+}
+
 mapView.onRouteReady(handleRouteReady);
 playPauseButton.addEventListener('click', handlePlayPauseClick);
 slider.addEventListener('input', handleSliderInput);
 speedInput.addEventListener('change', handleSpeedChange);
+showMarkersToggle.addEventListener('change', handleShowMarkersChange);
 stopAtMarkerToggle.addEventListener('change', handleStopAtMarkerChange);
-updateDonationProgress();
 
 playPauseButton.disabled = true;
 slider.disabled = true;
 currentTimeLabel.textContent = formatPlaybackTime(locations[0].timestampMs);
-currentLocationLabel.textContent = `${locations[0].locationAddress} (pause ${MARKER_DWELL_MS / 1000}s)`;
+currentLocationLabel.textContent = locations[0].locationAddress;

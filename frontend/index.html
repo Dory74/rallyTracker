@@ -42,40 +42,6 @@
       </div>
     </header>
 
-    <aside id="donate" class="donation-popout" aria-labelledby="donation-popout-heading" tabindex="-1">
-      <div class="donation-popout__tab" aria-hidden="true">
-        <span class="donation-popout__tab-label">DONATION STATUS</span>
-      </div>
-      <div class="donation-popout__panel">
-        <div class="window-title donation-popout__title">
-          <span id="donation-popout-heading">COOL EARTH FUND-O-METER</span>
-          <span class="window-buttons" aria-hidden="true">_ □ X</span>
-        </div>
-
-        <div class="donation-popout__body">
-          <p class="card-kicker">JustGiving preview</p>
-          <div id="donation-amount" class="donation-popout__amount">£0</div>
-          <p id="donation-target" class="donation-popout__target">raised of £500 minimum target</p>
-
-          <div id="donation-meter" class="donation-meter" aria-label="Donation progress: 0 percent">
-            <div id="donation-meter-fill" class="donation-meter__fill" style="width: 0%;"></div>
-          </div>
-
-          <div class="donation-popout__stats">
-            <span id="donation-percent">0%</span>
-            <span id="donation-supporters">0 supporters</span>
-          </div>
-
-          <p id="donation-status" class="donation-popout__status">Checking JustGiving...</p>
-
-          <a class="big-button" href="https://www.justgiving.com/page/notsofabia2026?utm_medium=FR&utm_source=CL"
-            target="_blank" rel="noreferrer">
-            Donate to Cool Earth on JustGiving
-          </a>
-        </div>
-      </div>
-    </aside>
-
     <section id="team" class="team-message" aria-labelledby="team-heading">
       <div class="team-message__intro">
         <p class="eyebrow">Message from the team</p>
@@ -124,11 +90,6 @@
         <span class="window-buttons" aria-hidden="true">_ □ X</span>
       </div>
 
-      <p class="tracker-intro">
-        Returning visitor? This is the bit you came for. Follow our route here once
-        the rally starts. Hit play to replay the journey from our diary entries.
-      </p>
-
       <div class="map-frame">
         <div id="map"></div>
       </div>
@@ -139,6 +100,10 @@
         <label class="toggle">
           <input id="follow-car-toggle" type="checkbox" checked>
           Follow car
+        </label>
+        <label class="toggle">
+          <input id="show-markers-toggle" type="checkbox" checked>
+          Show markers
         </label>
         <label class="toggle">
           <input id="stop-at-marker-toggle" type="checkbox">
@@ -196,7 +161,7 @@
         </div>
       </article>
 
-      <article class="preview-card donate-card">
+      <article id="donate" class="preview-card donate-card">
         <div class="pixel-badge">DONATE.EXE</div>
         <div class="card-body">
           <p class="card-kicker">JustGiving</p>

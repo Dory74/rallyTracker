@@ -35,8 +35,7 @@ button:focus-visible,
 input:focus-visible,
 select:focus-visible,
 textarea:focus-visible,
-.toggle:focus-within,
-.donation-popout:focus-visible {
+.toggle:focus-within {
   outline: 4px solid #ffea00;
   outline-offset: 3px;
   box-shadow: 0 0 0 6px #12003d;
@@ -77,125 +76,6 @@ p {
 .site-header {
   margin-bottom: 18px;
   background: #ffe9a6;
-}
-
-.donation-popout {
-  position: fixed;
-  top: 170px;
-  right: 0;
-  z-index: 1200;
-  display: grid;
-  grid-template-columns: 38px 310px;
-  transform: translateX(310px);
-  transition: transform 180ms ease;
-}
-
-.donation-popout:hover,
-.donation-popout:focus-within,
-.donation-popout:target {
-  transform: translateX(0);
-}
-
-.donation-popout__tab {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  min-height: 190px;
-  padding: 10px 0;
-  background: #ffea00;
-  border: 3px solid #12003d;
-  border-right: 0;
-  box-shadow: 5px 5px 0 #000000;
-  color: #12003d;
-  font-family: 'Courier New', monospace;
-  font-size: 14px;
-  font-weight: 900;
-  text-align: center;
-  text-orientation: mixed;
-  writing-mode: vertical-rl;
-}
-
-.donation-popout__panel {
-  background: #d7d7d7;
-  border: 3px solid #12003d;
-  box-shadow: 7px 7px 0 #000000;
-}
-
-.donation-popout__title {
-  font-size: 13px;
-}
-
-.donation-popout__body {
-  padding: 14px;
-  background: #ffe9a6;
-  border-top: 2px solid #ffffff;
-  border-left: 2px solid #ffffff;
-  border-right: 2px solid #6b6b6b;
-  border-bottom: 2px solid #6b6b6b;
-}
-
-.donation-popout__amount {
-  margin: 4px 0;
-  padding: 8px 10px;
-  background: #000000;
-  border: 3px inset #d7d7d7;
-  color: #00ff66;
-  font-family: 'Courier New', monospace;
-  font-size: 44px;
-  font-weight: 900;
-  line-height: 1;
-  text-shadow: 0 0 6px #00ff66;
-}
-
-.donation-popout__target {
-  margin: 0 0 10px;
-  font-family: 'Courier New', monospace;
-  font-size: 13px;
-  font-weight: 700;
-}
-
-.donation-meter {
-  height: 28px;
-  padding: 3px;
-  overflow: hidden;
-  background: #ffffff;
-  border: 3px inset #d7d7d7;
-}
-
-.donation-meter__fill {
-  height: 100%;
-  min-width: 6px;
-  background: repeating-linear-gradient(
-    90deg,
-    #00ff66,
-    #00ff66 12px,
-    #ffea00 12px,
-    #ffea00 24px
-  );
-  border-right: 2px solid #12003d;
-}
-
-.donation-popout__stats {
-  display: flex;
-  justify-content: space-between;
-  gap: 8px;
-  margin-top: 8px;
-  font-family: 'Courier New', monospace;
-  font-size: 12px;
-  font-weight: 900;
-}
-
-.donation-popout__body p {
-  font-size: 13px;
-}
-
-.donation-popout__status {
-  padding: 7px 8px;
-  background: #ffffff;
-  border: 2px dashed #12003d;
-  font-family: 'Courier New', monospace;
-  font-weight: 700;
 }
 
 .top-strip {
@@ -401,15 +281,6 @@ p {
   white-space: pre-wrap;
 }
 
-.tracker-intro {
-  max-width: 65ch;
-  margin: 0;
-  padding: 12px 14px;
-  background: #ffe9a6;
-  border-top: 3px solid #12003d;
-  font-weight: 700;
-}
-
 .window-title {
   display: flex;
   justify-content: space-between;
@@ -517,6 +388,14 @@ p {
   border: 0;
 }
 
+.retro-location-marker--hidden {
+  pointer-events: none;
+}
+
+.retro-location-marker--hidden .retro-location-marker__pin {
+  opacity: 0;
+}
+
 .retro-location-marker__pin {
   position: relative;
   display: grid;
@@ -526,7 +405,9 @@ p {
   background: #ffea00;
   border: 3px solid #12003d;
   box-shadow: 4px 4px 0 #000000;
-  transform: rotate(45deg);
+  transform: scale(var(--location-marker-scale, 1)) rotate(45deg);
+  transform-origin: center bottom;
+  transition: opacity 140ms ease, transform 140ms ease;
 }
 
 .retro-location-marker__pin::before {
@@ -873,24 +754,6 @@ p {
 }
 
 @media (max-width: 900px) {
-  .donation-popout {
-    position: static;
-    display: block;
-    margin-bottom: 20px;
-    transform: none;
-  }
-
-  .donation-popout__tab {
-    display: flex;
-    justify-content: space-between;
-    min-height: 0;
-    padding: 8px 10px;
-    border-right: 3px solid #12003d;
-    border-bottom: 0;
-    text-orientation: initial;
-    writing-mode: horizontal-tb;
-  }
-
   .hero,
   .content-grid,
   .entry-form__grid,
