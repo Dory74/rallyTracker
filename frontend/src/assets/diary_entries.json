@@ -1037,7 +1037,7 @@
   {
     "id": 80,
     "locationAddress": "",
-    "locationLat": 36.9212530,
+    "locationLat": 36.921253,
     "locationLng": 30.6670421,
     "locationDate": "2026-08-03",
     "locationTime": "08:00",
@@ -1149,6 +1149,36 @@
       "Heading out from our lovely beds and shower to see some sights and make our way towards the border."
     ],
     "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 89,
+    "locationAddress": "",
+    "locationLat": 41.70176766119619,
+    "locationLng": 44.81675971633454,
+    "locationDate": "2026-08-06",
+    "locationTime": "09:48",
+    "locationNotes": [
+      "Photo Test entry"
+    ],
+    "locationImage": [
+      "/diary-images/89_2026-08-06_09-48_1.png"
+    ],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 90,
+    "locationAddress": "",
+    "locationLat": 41.70169786019839,
+    "locationLng": 44.816586638188916,
+    "locationDate": "2026-08-06",
+    "locationTime": "09:50",
+    "locationNotes": [
+      "Test entry 2"
+    ],
+    "locationImage": [
+      "/diary-images/90_2026-08-06_09-50_1.jpg"
+    ],
     "entryOwner": "Blake Smith"
   }
 ]

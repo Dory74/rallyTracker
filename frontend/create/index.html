@@ -55,7 +55,7 @@
             <select id="entry-owner" name="entryOwner" required>
               <option value="Adam">Adam</option>
               <option value="Ari">Ari</option>
-              <option value="Blake Smith">Blake</option>
+              <option value="Blake Smith" selected>Blake</option>
               <option value="Zac">Zac</option>
             </select>
           </label>
@@ -91,8 +91,14 @@
           </label>
 
           <label class="entry-form__wide">
-            Location Images
-            <textarea id="location-image" name="locationImage" rows="3"></textarea>
+            Location Photos
+            <input
+              id="location-image"
+              name="locationImage"
+              type="file"
+              accept="image/jpeg,image/png,image/webp,image/gif"
+              multiple
+            >
           </label>
         </div>
 
