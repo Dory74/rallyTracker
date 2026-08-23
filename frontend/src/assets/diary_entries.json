@@ -1154,31 +1154,710 @@
   {
     "id": 89,
     "locationAddress": "",
-    "locationLat": 41.70176766119619,
-    "locationLng": 44.81675971633454,
+    "locationLat": 42.492157167691595,
+    "locationLng": 44.45316797580443,
     "locationDate": "2026-08-06",
-    "locationTime": "09:48",
+    "locationTime": "16:52",
     "locationNotes": [
-      "Photo Test entry"
+      "Up at a Russian Georgian peace monument in in actually not sure what mountain range. But we are going to head to our camp for the night soon and try to hit the border early in the morning. Hopfully all goes well and quick."
     ],
     "locationImage": [
-      "/diary-images/89_2026-08-06_09-48_1.png"
+      "/diary-images/89_2026-08-06_16-52_1.jpg"
     ],
     "entryOwner": "Blake Smith"
   },
   {
     "id": 90,
     "locationAddress": "",
-    "locationLat": 41.70169786019839,
-    "locationLng": 44.816586638188916,
+    "locationLat": 42.665176359097025,
+    "locationLng": 44.61790592672655,
     "locationDate": "2026-08-06",
-    "locationTime": "09:50",
+    "locationTime": "19:47",
     "locationNotes": [
-      "Test entry 2"
+      "Up the mountains tonight, think this is the highest with slept so far. Just doing some repairs to the car putting the new shocks on that we got yesterday and Tbilisi. dusting off the last of our beers and getting everything ready to cross the border tomorrow morning bright and early."
     ],
     "locationImage": [
-      "/diary-images/90_2026-08-06_09-50_1.jpg"
+      "/diary-images/90_2026-08-06_19-47_1.jpg"
     ],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 91,
+    "locationAddress": "",
+    "locationLat": 42.66516077920892,
+    "locationLng": 44.61795434276338,
+    "locationDate": "2026-08-07",
+    "locationTime": "04:57",
+    "locationNotes": [
+      "We out of here, an early rise and quick pack up to head to the border. But good damn it is gold up here at 2300m"
+    ],
+    "locationImage": [
+      "/diary-images/91_2026-08-07_04-57_1.jpg"
+    ],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 92,
+    "locationAddress": "",
+    "locationLat": 42.73868291567444,
+    "locationLng": 44.62929836321387,
+    "locationDate": "2026-08-07",
+    "locationTime": "05:37",
+    "locationNotes": [
+      "At the border, now the wait begins"
+    ],
+    "locationImage": [
+      "/diary-images/92_2026-08-07_05-37_1.jpg"
+    ],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 93,
+    "locationAddress": "",
+    "locationLat": 42.79545178172755,
+    "locationLng": 44.63523306908452,
+    "locationDate": "2026-08-07",
+    "locationTime": "15:16",
+    "locationNotes": [
+      "11 hours later and we are in mother Russia later. We now all get to tick the box on forms “Have you been to Russia recently”"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 94,
+    "locationAddress": "",
+    "locationLat": 43.15917600949792,
+    "locationLng": 44.732684581331554,
+    "locationDate": "2026-08-07",
+    "locationTime": "16:44",
+    "locationNotes": [
+      "First stop down, I’m sure many to go. Long live mother Russia"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 95,
+    "locationAddress": "",
+    "locationLat": 43.2412335616104,
+    "locationLng": 46.5003716823735,
+    "locationDate": "2026-08-07",
+    "locationTime": "18:59",
+    "locationNotes": [
+      "Second stop"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 96,
+    "locationAddress": "",
+    "locationLat": 43.26893065760926,
+    "locationLng": 46.554808764040104,
+    "locationDate": "2026-08-07",
+    "locationTime": "19:15",
+    "locationNotes": [
+      "Number 3"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 97,
+    "locationAddress": "",
+    "locationLat": 43.52172054744271,
+    "locationLng": 46.378101883265366,
+    "locationDate": "2026-08-07",
+    "locationTime": "20:08",
+    "locationNotes": [
+      "Stop 4 and 5"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 98,
+    "locationAddress": "",
+    "locationLat": 43.830816091545294,
+    "locationLng": 46.67302816665845,
+    "locationDate": "2026-08-07",
+    "locationTime": "21:02",
+    "locationNotes": [
+      "Stop 6"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 99,
+    "locationAddress": "",
+    "locationLat": 43.828046768429495,
+    "locationLng": 46.676021286511315,
+    "locationDate": "2026-08-07",
+    "locationTime": "21:27",
+    "locationNotes": [
+      "At our Russian sleeping spot for the night m. Gonna be up bright and early once again to cross into Kazakhstan. It was a day full of border shenanigans and about half a dozen cop checkpoints. But we made it"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 100,
+    "locationAddress": "",
+    "locationLat": 43.82803989739499,
+    "locationLng": 46.67599145153729,
+    "locationDate": "2026-08-08",
+    "locationTime": "07:49",
+    "locationNotes": [
+      "And off we go, hopefully in Kazakhstan but the end of day"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 101,
+    "locationAddress": "",
+    "locationLat": 43.832140868444384,
+    "locationLng": 46.650082815706384,
+    "locationDate": "2026-08-08",
+    "locationTime": "08:04",
+    "locationNotes": [
+      "Number 7"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 102,
+    "locationAddress": "",
+    "locationLat": 46.5561992209023,
+    "locationLng": 48.770590579180144,
+    "locationDate": "2026-08-09",
+    "locationTime": "00:05",
+    "locationNotes": [
+      "Through the border into Kazakhstan, now just to get insurance and find somewhere to sleep"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 103,
+    "locationAddress": "",
+    "locationLat": 46.58897769355573,
+    "locationLng": 49.06573638523401,
+    "locationDate": "2026-08-09",
+    "locationTime": "08:43",
+    "locationNotes": [
+      "First time waking up in Kazakhstan. Now to do 12-14 hours of driving, yay…"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 104,
+    "locationAddress": "",
+    "locationLat": 46.68201692361107,
+    "locationLng": 49.431893295672396,
+    "locationDate": "2026-08-09",
+    "locationTime": "10:50",
+    "locationNotes": [
+      "After some clunks and clacks, this could be the end of poor skittles. A melted spark plug and a drowning cylinder 2. 200ks away from a city and 50 from a mechanic. Updates to come, hopfully not ones that include a plane ticket"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 105,
+    "locationAddress": "",
+    "locationLat": 46.684132874007865,
+    "locationLng": 49.443321645889725,
+    "locationDate": "2026-08-09",
+    "locationTime": "14:09",
+    "locationNotes": [
+      "On the road again. All be it in the back off a tow truck. A cool 200 usd to get to the next major town where hopfully done repairs await"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 106,
+    "locationAddress": "",
+    "locationLat": 47.12478835301322,
+    "locationLng": 51.95077079353755,
+    "locationDate": "2026-08-09",
+    "locationTime": "17:57",
+    "locationNotes": [
+      "We have made it to town. In the forts garage now hoping to get a diagnosis and see where we go from there"
+    ],
+    "locationImage": [
+      "/diary-images/106_2026-08-09_17-57_1.jpg"
+    ],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 107,
+    "locationAddress": "",
+    "locationLat": 47.12486976268498,
+    "locationLng": 51.950373939471966,
+    "locationDate": "2026-08-09",
+    "locationTime": "19:45",
+    "locationNotes": [
+      "We have found hotel for the night, it definitely is not the ritz, one of our rooms doesn’t have a flushing toilet, and the other no working ac. But we’ve been camping so oh well. Will head back to the mechanic tmrw and see what the news is"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 108,
+    "locationAddress": "",
+    "locationLat": 47.127948964735694,
+    "locationLng": 51.95555083217099,
+    "locationDate": "2026-08-11",
+    "locationTime": "16:16",
+    "locationNotes": [
+      "After an eventful walk home resulting in a trip to a nice Kazak hospital, and skittles having a new valve and clean injectors we are on the road again. We have 28 hours to the boarder and a dream of Uzbekistan"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 109,
+    "locationAddress": "",
+    "locationLat": 49.17413897362668,
+    "locationLng": 56.47011007199338,
+    "locationDate": "2026-08-11",
+    "locationTime": "23:35",
+    "locationNotes": [
+      "Stop one on the cannon ball to the sunk border. It is currently 23:30 and we have 21 hours to go"
+    ],
+    "locationImage": [
+      "/diary-images/109_2026-08-11_23-35_1.jpg"
+    ],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 110,
+    "locationAddress": "",
+    "locationLat": 44.10256750598003,
+    "locationLng": 67.05347517408454,
+    "locationDate": "2026-08-12",
+    "locationTime": "20:55",
+    "locationNotes": [
+      "I don’t even remember what my last entry was, but we are still on our way to the Uzbek border. Think the plan is to stop in a few hours get some sleep then head off early to cross"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 111,
+    "locationAddress": "",
+    "locationLat": 41.45748514031468,
+    "locationLng": 69.20473748502545,
+    "locationDate": "2026-08-13",
+    "locationTime": "04:06",
+    "locationNotes": [
+      "And we have made it to the Uzbek border. Now it’s just a matter of how long until we are in Uzbek…"
+    ],
+    "locationImage": [
+      "/diary-images/111_2026-08-13_04-06_1.jpg"
+    ],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 112,
+    "locationAddress": "",
+    "locationLat": 41.45007095465525,
+    "locationLng": 69.21098890796976,
+    "locationDate": "2026-08-13",
+    "locationTime": "05:28",
+    "locationNotes": [
+      "Three of us are through the crossing on foot, now just to wait for Zac with the car"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 113,
+    "locationAddress": "",
+    "locationLat": 41.36641563086719,
+    "locationLng": 69.24049024937361,
+    "locationDate": "2026-08-13",
+    "locationTime": "08:34",
+    "locationNotes": [
+      "We are through the border, now into Tashkent to find a place to stay and explore the city"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 114,
+    "locationAddress": "",
+    "locationLat": 41.29939005880263,
+    "locationLng": 69.2923893646064,
+    "locationDate": "2026-08-13",
+    "locationTime": "13:34",
+    "locationNotes": [
+      "We’ve arrived at our hostel for the night. Time to finally get some real sleep in."
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 115,
+    "locationAddress": "",
+    "locationLat": 41.29944182904374,
+    "locationLng": 69.29264351108884,
+    "locationDate": "2026-08-14",
+    "locationTime": "11:34",
+    "locationNotes": [
+      "After a good nap yesterday we went out to meet some other teams for drinks and had a blast. Now it’s check out time and off to explore Tashkent"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 116,
+    "locationAddress": "",
+    "locationLat": 41.347556774879195,
+    "locationLng": 69.28554625190591,
+    "locationDate": "2026-08-14",
+    "locationTime": "12:55",
+    "locationNotes": [
+      "Plov"
+    ],
+    "locationImage": [
+      "/diary-images/116_2026-08-14_12-55_1.jpg"
+    ],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 117,
+    "locationAddress": "",
+    "locationLat": 41.31830478066204,
+    "locationLng": 69.25094652820286,
+    "locationDate": "2026-08-14",
+    "locationTime": "21:31",
+    "locationNotes": [
+      "What a day in Tashkent. Walked around the markets, through the Islamic cultural centre, got some beers for lunch. Then some beers for dinner along with some pool with Ollie and Boris. Now off to a camp site, back to setting up tents in the dark then to another city tmrw"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 118,
+    "locationAddress": "",
+    "locationLat": 40.9914219344558,
+    "locationLng": 69.31192369086843,
+    "locationDate": "2026-08-14",
+    "locationTime": "23:41",
+    "locationNotes": [
+      "Back into the swing of things with another field tonight."
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 119,
+    "locationAddress": "",
+    "locationLat": 41.00618478445875,
+    "locationLng": 69.30843821238902,
+    "locationDate": "2026-08-15",
+    "locationTime": "09:03",
+    "locationNotes": [
+      "Off to Samarkand today"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 120,
+    "locationAddress": "",
+    "locationLat": 39.65804694660812,
+    "locationLng": 66.98160586379329,
+    "locationDate": "2026-08-15",
+    "locationTime": "16:15",
+    "locationNotes": [
+      "At this point it feels like we are kinda cheating staying at another hostel, but that’s what you gotta do if you want to properly enjoy cities like this. But off into Tajikistan tmrw fingers crossed for another uneventful border crossing"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 121,
+    "locationAddress": "",
+    "locationLat": 39.65817623927349,
+    "locationLng": 66.98149138430296,
+    "locationDate": "2026-08-16",
+    "locationTime": "10:02",
+    "locationNotes": [
+      "Off to Tajikistan today, we’ve been lucky so far but today’s the day we cross the border in 40 degree heat… can’t fucking wait"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 122,
+    "locationAddress": "",
+    "locationLat": 38.58114900728492,
+    "locationLng": 68.78525347320226,
+    "locationDate": "2026-08-17",
+    "locationTime": "17:15",
+    "locationNotes": [
+      "After a long day of running around getting parts and sweating our balls off at a frankly humongous car and stationary and hardware and metal work and lighting and furniture and I’m pretty sure every other product market we are leaving Dushanbe. Not sure where we are headed but towards the pamir highway"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 123,
+    "locationAddress": "",
+    "locationLat": 37.91591687536031,
+    "locationLng": 69.85661282927602,
+    "locationDate": "2026-08-17",
+    "locationTime": "23:42",
+    "locationNotes": [
+      "I’m tired as hell, it’s been a long day but off to bed now. With some kms to get under us tmrw"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 124,
+    "locationAddress": "",
+    "locationLat": 37.91594519369633,
+    "locationLng": 69.85659357527591,
+    "locationDate": "2026-08-18",
+    "locationTime": "08:24",
+    "locationNotes": [
+      "Leaving for a big day of driving, about 9 hrs on maps. So probably 15 for us"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 125,
+    "locationAddress": "",
+    "locationLat": 37.488006093377585,
+    "locationLng": 71.55413078186233,
+    "locationDate": "2026-08-18",
+    "locationTime": "21:33",
+    "locationNotes": [
+      "Made it off the high way, what a fucking day. Found the Norwegians, giving them there water pump then getting the fuck into bed"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 126,
+    "locationAddress": "",
+    "locationLat": 37.48774231188322,
+    "locationLng": 71.55184866190343,
+    "locationDate": "2026-08-19",
+    "locationTime": "10:13",
+    "locationNotes": [
+      "Leaving the accommodation with a slightly heavier car. We’ve picked up a hitchhiker and are dropping her off at the edge of town. Then some errands to run here before starting to head to the Whakain valley"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 127,
+    "locationAddress": "",
+    "locationLat": 37.41761627603963,
+    "locationLng": 71.49696236268024,
+    "locationDate": "2026-08-19",
+    "locationTime": "12:15",
+    "locationNotes": [
+      "Back on the pamir"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 128,
+    "locationAddress": "",
+    "locationLat": 36.724644110219394,
+    "locationLng": 71.61617000165384,
+    "locationDate": "2026-08-19",
+    "locationTime": "17:16",
+    "locationNotes": [
+      "We’ve made it to our town for the day, sitting down for some cold(ish) beers, hopfully doing some planning for tmrw"
+    ],
+    "locationImage": [
+      "/diary-images/128_2026-08-19_17-16_1.jpg"
+    ],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 129,
+    "locationAddress": "",
+    "locationLat": 36.696493900415206,
+    "locationLng": 71.65672685026345,
+    "locationDate": "2026-08-20",
+    "locationTime": "09:55",
+    "locationNotes": [
+      "Leaving camp, heading to somewhere today. Spent the night in someone’s garden, they gave us dinner and tajikstani moonshine"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 130,
+    "locationAddress": "",
+    "locationLat": 37.76144112501462,
+    "locationLng": 73.28494944162526,
+    "locationDate": "2026-08-21",
+    "locationTime": "16:20",
+    "locationNotes": [
+      "Yaks"
+    ],
+    "locationImage": [
+      "/diary-images/130_2026-08-21_16-20_1.jpg"
+    ],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 131,
+    "locationAddress": "",
+    "locationLat": 38.15773996384191,
+    "locationLng": 73.96002510858679,
+    "locationDate": "2026-08-21",
+    "locationTime": "20:40",
+    "locationNotes": [
+      "At our campsite for the night, what a fucking day. I’m so rinsed for no reason. Still got another day or two until osh"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 132,
+    "locationAddress": "",
+    "locationLat": 38.15772249940216,
+    "locationLng": 73.96002232910502,
+    "locationDate": "2026-08-22",
+    "locationTime": "08:44",
+    "locationNotes": [
+      "Leaving camp for the night, gotta pick up some water and more food, then more mountain passes"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 133,
+    "locationAddress": "",
+    "locationLat": 39.728611782622195,
+    "locationLng": 73.24701619081844,
+    "locationDate": "2026-08-22",
+    "locationTime": "20:02",
+    "locationNotes": [
+      "Arrived at the acom for the night"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 134,
+    "locationAddress": "",
+    "locationLat": 46.5453827,
+    "locationLng": 48.6338903,
+    "locationDate": "2026-08-08",
+    "locationTime": "18:45",
+    "locationNotes": [
+      "Arrived at Russian side border. I'm guessing we'll be free in Kazakhstan by 11pm"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 135,
+    "locationAddress": "",
+    "locationLat": 46.5460819,
+    "locationLng": 48.6469758,
+    "locationDate": "2026-08-08",
+    "locationTime": "21:30",
+    "locationNotes": [
+      "Not sure when it started taking 3 hours to leave a country, but we are officially in no mans land. Now we have to enter Kazakhstan"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 136,
+    "locationAddress": "",
+    "locationLat": 38.630556,
+    "locationLng": 68.864444,
+    "locationDate": "2026-08-16",
+    "locationTime": "21:30",
+    "locationNotes": [
+      "Realised that I forgot an entry for the Tajikistan border crossing today. It wasn't to bad tho pretty breezy to walk across but Zac did have to wait for an hour for the e bank to open. As for driving to Dushanbe it was pretty fucking awesome. Tajikistan might have some of the coolest mountains we've seen so far, and some of the sketches drivers on said mountains. But is nice to be off Uzbekistan highways at least for now."
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 137,
+    "locationAddress": "",
+    "locationLat": 38.630556,
+    "locationLng": 68.864444,
+    "locationDate": "2026-08-17",
+    "locationTime": "19:41",
+    "locationNotes": [
+      "Leaving our campsite and into Dushanbe. Gotta try and pick up a part for another team, get our gbao permits from a man. Some shopping, some cash out, and some other bits and bobs before the pamir"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 138,
+    "locationAddress": "",
+    "locationLat": 38.2975,
+    "locationLng": 70.6075,
+    "locationDate": "2026-08-18",
+    "locationTime": "10:40",
+    "locationNotes": [
+      "The pamir highway has begun, about 20 minutes ago but who's counting"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 139,
+    "locationAddress": "",
+    "locationLat": 37.133889,
+    "locationLng": 72.727222,
+    "locationDate": "2026-08-20",
+    "locationTime": "16:30",
+    "locationNotes": [
+      "After a day of convoying with love rally we got to our campsite for the night. Up in the pamirs after scouting the river crossing going to hit it tmrw."
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 140,
+    "locationAddress": "",
+    "locationLat": 37.133889,
+    "locationLng": 72.727222,
+    "locationDate": "2026-08-21",
+    "locationTime": "07:20",
+    "locationNotes": [
+      "Leaving campsite for the morning, got the river crossing and the rest of the pamirs to do"
+    ],
+    "locationImage": [],
+    "entryOwner": "Blake Smith"
+  },
+  {
+    "id": 141,
+    "locationAddress": "",
+    "locationLat": 37.633333,
+    "locationLng": 73.079444,
+    "locationDate": "2026-08-21",
+    "locationTime": "15:00",
+    "locationNotes": [
+      "Ohh my god, tarseal. After many hours of jutter bar gravel, and our skulls shaking loose we are onto the paved highway part of the pamir, not sure how long it will last but we will take it while it lasts"
+    ],
+    "locationImage": [],
     "entryOwner": "Blake Smith"
   }
 ]
